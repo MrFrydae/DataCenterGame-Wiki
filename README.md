@@ -6,20 +6,22 @@ A field guide to Waseku’s **Data Center**. Start with the customer wall, size 
 
 ## Find a customer
 
+[Browse all 34 logos, workload icons and app markers](Artwork.md)
+
 Click a customer for compatible-server sizing examples, subnet and VLAN suggestions, and a plan for the next request. All figures in the three app columns are required IOPS.
 
 | # | Customer | App 0 | App 1 | App 2 | Total IOPS | Service requests seen |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
-| 01 | [Bermuda Triangle Backup](customers/01-bermuda-triangle-backup.md) | 40,000 | — | — | 40,000 | None recorded |
-| 02 | [Dad Joke Database](customers/02-dad-joke-database.md) | 80,000 | — | — | 80,000 | None recorded |
-| 03 | [UFO Download Station](customers/03-ufo-download-station.md) | 100,000 | — | — | 100,000 | App 0 · dedicated 50,000 IOPS |
-| 04 | [TaxHaven Holdings](customers/04-taxhaven-holdings.md) | 120,000 | — | — | 120,000 | None recorded |
-| 05 | [FakeNews Daily](customers/05-fakenews-daily.md) | 100,000 | 50,000 | — | 150,000 | App 0 · TCP 443 |
-| 06 | [Pollution Plus](customers/06-pollution-plus.md) | 100,000 | 70,000 | — | 170,000 | None recorded |
-| 07 | [ClimateChange Industries](customers/07-climatechange-industries.md) | 100,000 | 90,000 | — | 190,000 | App 1 · dedicated 45,000 IOPS |
-| 08 | [Probability Manufacturing](customers/08-probability-manufacturing.md) | 100,000 | 70,000 | 70,000 | 240,000 | None recorded |
-| 09 | [Counterfeit Goods Distribution](customers/09-counterfeit-goods-distribution.md) | 120,000 | 80,000 | 90,000 | 290,000 | App 1 · dedicated 40,000 IOPS |
-| 10 | [Madeep](customers/10-madeep.md) | 140,000 | 100,000 | 110,000 | 350,000 | App 1 · 256 TB and App 2 · TCP 443 |
+| 01 | [<img src="images/logos/01-bermuda-triangle-backup.webp" alt="Bermuda Triangle Backup" width="36">](images/logos/01-bermuda-triangle-backup.webp) [Bermuda Triangle Backup](customers/01-bermuda-triangle-backup.md) | 40,000 | — | — | 40,000 | None recorded |
+| 02 | [<img src="images/logos/02-dad-joke-database.webp" alt="Dad Joke Database" width="36">](images/logos/02-dad-joke-database.webp) [Dad Joke Database](customers/02-dad-joke-database.md) | 80,000 | — | — | 80,000 | None recorded |
+| 03 | [<img src="images/logos/03-ufo-download-station.webp" alt="UFO Download Station" width="36">](images/logos/03-ufo-download-station.webp) [UFO Download Station](customers/03-ufo-download-station.md) | 100,000 | — | — | 100,000 | App 0 · dedicated 50,000 IOPS |
+| 04 | [<img src="images/logos/04-taxhaven-holdings.webp" alt="TaxHaven Holdings" width="36">](images/logos/04-taxhaven-holdings.webp) [TaxHaven Holdings](customers/04-taxhaven-holdings.md) | 120,000 | — | — | 120,000 | None recorded |
+| 05 | [<img src="images/logos/05-fakenews-daily.webp" alt="FakeNews Daily" width="36">](images/logos/05-fakenews-daily.webp) [FakeNews Daily](customers/05-fakenews-daily.md) | 100,000 | 50,000 | — | 150,000 | App 0 · TCP 443 |
+| 06 | [<img src="images/logos/06-pollution-plus.webp" alt="Pollution Plus" width="36">](images/logos/06-pollution-plus.webp) [Pollution Plus](customers/06-pollution-plus.md) | 100,000 | 70,000 | — | 170,000 | None recorded |
+| 07 | [<img src="images/logos/07-climatechange-industries.webp" alt="ClimateChange Industries" width="36">](images/logos/07-climatechange-industries.webp) [ClimateChange Industries](customers/07-climatechange-industries.md) | 100,000 | 90,000 | — | 190,000 | App 1 · dedicated 45,000 IOPS |
+| 08 | [<img src="images/logos/08-probability-manufacturing.webp" alt="Probability Manufacturing" width="36">](images/logos/08-probability-manufacturing.webp) [Probability Manufacturing](customers/08-probability-manufacturing.md) | 100,000 | 70,000 | 70,000 | 240,000 | None recorded |
+| 09 | [<img src="images/logos/09-counterfeit-goods-distribution.webp" alt="Counterfeit Goods Distribution" width="36">](images/logos/09-counterfeit-goods-distribution.webp) [Counterfeit Goods Distribution](customers/09-counterfeit-goods-distribution.md) | 120,000 | 80,000 | 90,000 | 290,000 | App 1 · dedicated 40,000 IOPS |
+| 10 | [<img src="images/logos/10-madeep.webp" alt="Madeep" width="36">](images/logos/10-madeep.webp) [Madeep](customers/10-madeep.md) | 140,000 | 100,000 | 110,000 | 350,000 | App 1 · 256 TB and App 2 · TCP 443 |
 
 Together these 19 apps require **1,730,000 IOPS**. “None recorded” means no card was captured for that customer. Check your own request list for additional objectives.
 

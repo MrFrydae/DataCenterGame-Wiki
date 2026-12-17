@@ -1,20 +1,20 @@
 # 09 · Counterfeit Goods Distribution
 
+[<img src="../images/logos/09-counterfeit-goods-distribution.webp" alt="Counterfeit Goods Distribution" width="170">](../images/logos/09-counterfeit-goods-distribution.webp)
+
 [Customer index](../README.md) · [Route planner](../Routing.md) · [Service requests](../Requests.md)
 
 **290,000 IOPS across 3 apps** · SFP+ customer connection
 
-![Counterfeit Goods Distribution — App 0 requires 120,000 IOPS, App 1 requires 80,000 IOPS, App 2 requires 90,000 IOPS](../images/profiles/09.png)
-
-*In-game artwork. Network values are examples. Check the subnet, gateway and VLAN on your own customer wall.*
+[View profile card](../images/profiles/09.png) · [Logo and icon index](../Artwork.md)
 
 ## Capacity before signing
 
 | App | Workload icon | Required IOPS | At 5,000 each | At 12,000 each |
 | --- | --- | ---: | ---: | ---: |
-| 0 · Yellow | Blue cylinder with top cap | 120,000 | 24 | 10 |
-| 1 · Blue | Connected dots | 80,000 | 16 | 7 |
-| 2 · Magenta | Window | 90,000 | 18 | 8 |
+| [<img src="../images/app-types/yellow-hexagon.png" alt="yellow hexagon" width="25">](../images/app-types/yellow-hexagon.png) 0 · Yellow | [<img src="../images/workloads/app04.png" alt="Blue cylinder with top cap" width="38">](../images/workloads/app04.png) Blue cylinder with top cap | 120,000 | 24 | 10 |
+| [<img src="../images/app-types/blue-circle.png" alt="blue circle" width="25">](../images/app-types/blue-circle.png) 1 · Blue | [<img src="../images/workloads/app03.png" alt="Connected dots" width="38">](../images/workloads/app03.png) Connected dots | 80,000 | 16 | 7 |
+| [<img src="../images/app-types/magenta-triangle.png" alt="magenta triangle" width="25">](../images/app-types/magenta-triangle.png) 2 · Magenta | [<img src="../images/workloads/app10.png" alt="Window" width="38">](../images/workloads/app10.png) Window | 90,000 | 18 | 8 |
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 28 servers producing 308,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
 

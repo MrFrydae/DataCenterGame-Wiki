@@ -1,19 +1,19 @@
 # 05 · FakeNews Daily
 
+[<img src="../images/logos/05-fakenews-daily.webp" alt="FakeNews Daily" width="170">](../images/logos/05-fakenews-daily.webp)
+
 [Customer index](../README.md) · [Route planner](../Routing.md) · [Service requests](../Requests.md)
 
 **150,000 IOPS across 2 apps** · SFP+ customer connection
 
-![FakeNews Daily — App 0 requires 100,000 IOPS, App 1 requires 50,000 IOPS](../images/profiles/05.png)
-
-*In-game artwork. Network values are examples. Check the subnet, gateway and VLAN on your own customer wall.*
+[View profile card](../images/profiles/05.png) · [Logo and icon index](../Artwork.md)
 
 ## Capacity before signing
 
 | App | Workload icon | Required IOPS | At 5,000 each | At 12,000 each |
 | --- | --- | ---: | ---: | ---: |
-| 0 · Yellow | Multicolor check | 100,000 | 20 | 9 |
-| 1 · Blue | Two overlapping petals | 50,000 | 10 | 5 |
+| [<img src="../images/app-types/yellow-hexagon.png" alt="yellow hexagon" width="25">](../images/app-types/yellow-hexagon.png) 0 · Yellow | [<img src="../images/workloads/app02.png" alt="Multicolor check" width="38">](../images/workloads/app02.png) Multicolor check | 100,000 | 20 | 9 |
+| [<img src="../images/app-types/blue-circle.png" alt="blue circle" width="25">](../images/app-types/blue-circle.png) 1 · Blue | [<img src="../images/workloads/app09.png" alt="Two overlapping petals" width="38">](../images/workloads/app09.png) Two overlapping petals | 50,000 | 10 | 5 |
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 15 servers producing 159,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
 

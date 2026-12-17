@@ -1,20 +1,20 @@
 # 10 · Madeep
 
+[<img src="../images/logos/10-madeep.webp" alt="Madeep" width="170">](../images/logos/10-madeep.webp)
+
 [Customer index](../README.md) · [Route planner](../Routing.md) · [Service requests](../Requests.md)
 
 **350,000 IOPS across 3 apps** · SFP+ customer connection
 
-![Madeep — App 0 requires 140,000 IOPS, App 1 requires 100,000 IOPS, App 2 requires 110,000 IOPS](../images/profiles/10.png)
-
-*In-game artwork. Network values are examples. Check the subnet, gateway and VLAN on your own customer wall.*
+[View profile card](../images/profiles/10.png) · [Logo and icon index](../Artwork.md)
 
 ## Capacity before signing
 
 | App | Workload icon | Required IOPS | At 5,000 each | At 12,000 each |
 | --- | --- | ---: | ---: | ---: |
-| 0 · Yellow | Interlocking loops | 140,000 | 28 | 12 |
-| 1 · Blue | Two overlapping petals | 100,000 | 20 | 9 |
-| 2 · Magenta | Interlocking loops | 110,000 | 22 | 10 |
+| [<img src="../images/app-types/yellow-hexagon.png" alt="yellow hexagon" width="25">](../images/app-types/yellow-hexagon.png) 0 · Yellow | [<img src="../images/workloads/app01.png" alt="Interlocking loops" width="38">](../images/workloads/app01.png) Interlocking loops | 140,000 | 28 | 12 |
+| [<img src="../images/app-types/blue-circle.png" alt="blue circle" width="25">](../images/app-types/blue-circle.png) 1 · Blue | [<img src="../images/workloads/app09.png" alt="Two overlapping petals" width="38">](../images/workloads/app09.png) Two overlapping petals | 100,000 | 20 | 9 |
+| [<img src="../images/app-types/magenta-triangle.png" alt="magenta triangle" width="25">](../images/app-types/magenta-triangle.png) 2 · Magenta | [<img src="../images/workloads/app01.png" alt="Interlocking loops" width="38">](../images/workloads/app01.png) Interlocking loops | 110,000 | 22 | 10 |
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 41 servers producing 359,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
 

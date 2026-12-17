@@ -1,18 +1,18 @@
 # 03 · UFO Download Station
 
+[<img src="../images/logos/03-ufo-download-station.webp" alt="UFO Download Station" width="170">](../images/logos/03-ufo-download-station.webp)
+
 [Customer index](../README.md) · [Route planner](../Routing.md) · [Service requests](../Requests.md)
 
 **100,000 IOPS across 1 app** · SFP+ customer connection
 
-![UFO Download Station — App 0 requires 100,000 IOPS](../images/profiles/03.png)
-
-*In-game artwork. Network values are examples. Check the subnet, gateway and VLAN on your own customer wall.*
+[View profile card](../images/profiles/03.png) · [Logo and icon index](../Artwork.md)
 
 ## Capacity before signing
 
 | App | Workload icon | Required IOPS | At 5,000 each | At 12,000 each |
 | --- | --- | ---: | ---: | ---: |
-| 0 · Yellow | Connected dots | 100,000 | 20 | 9 |
+| [<img src="../images/app-types/yellow-hexagon.png" alt="yellow hexagon" width="25">](../images/app-types/yellow-hexagon.png) 0 · Yellow | [<img src="../images/workloads/app03.png" alt="Connected dots" width="38">](../images/workloads/app03.png) Connected dots | 100,000 | 20 | 9 |
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 10 servers producing 106,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
 

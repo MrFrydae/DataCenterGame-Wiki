@@ -1,18 +1,18 @@
 # 02 · Dad Joke Database
 
+[<img src="../images/logos/02-dad-joke-database.webp" alt="Dad Joke Database" width="170">](../images/logos/02-dad-joke-database.webp)
+
 [Customer index](../README.md) · [Route planner](../Routing.md) · [Service requests](../Requests.md)
 
 **80,000 IOPS across 1 app** · SFP+ customer connection
 
-![Dad Joke Database — App 0 requires 80,000 IOPS](../images/profiles/02.png)
-
-*In-game artwork. Network values are examples. Check the subnet, gateway and VLAN on your own customer wall.*
+[View profile card](../images/profiles/02.png) · [Logo and icon index](../Artwork.md)
 
 ## Capacity before signing
 
 | App | Workload icon | Required IOPS | At 5,000 each | At 12,000 each |
 | --- | --- | ---: | ---: | ---: |
-| 0 · Yellow | Connected dots | 80,000 | 16 | 7 |
+| [<img src="../images/app-types/yellow-hexagon.png" alt="yellow hexagon" width="25">](../images/app-types/yellow-hexagon.png) 0 · Yellow | [<img src="../images/workloads/app03.png" alt="Connected dots" width="38">](../images/workloads/app03.png) Connected dots | 80,000 | 16 | 7 |
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 9 servers producing 101,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
 
