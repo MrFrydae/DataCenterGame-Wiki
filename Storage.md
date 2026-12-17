@@ -71,7 +71,7 @@ Check for 15.36 TB reserved for protection and 30.72 TB usable. With 2.5× data 
 
 ## Wire one group
 
-Each line represents one fiber. Follow the left side for A and the right side for B. Switch ports **01–08** go to the two shelves. Ports **09–16** go to server HBAs. Both shelves in a group serve the same eight machines.
+Each line represents one fiber. Follow the left side for A and the right side for B. Switch ports **01–08** go to the two shelves. Ports **09–16** go to server HBAs. All eight servers in a group can reach both shelves. You choose the storage assignments separately.
 
 ![Both SAN groups showing all 64 links from four shelves through four switches to 16 dual-port servers](images/san/overview.png)
 
@@ -132,33 +132,42 @@ The menu pairs odd IDs on the left with even IDs on the right. The rack drawings
 
 ## Rack diagrams
 
-Read each cable tag as **switch / port**. For example, follow the left HBA of server 01 to A1 / 09 and the right HBA to B1 / 09. The small dark jacks beside the HBA are for Ethernet. The shelf labels show the entire group that can access each shelf.
+Each rack uses **32 fibers**. Connect each server’s left HBA port to switch A and its right HBA port to switch B. Leave the two switches independent. The small dark Ethernet jacks beside the HBA stay on the compute network.
 
-[Print both rack diagrams](images/san/rack.pdf) · [Open group 1](images/san/rack-1.png) · [Open group 2](images/san/rack-2.png)
+Read each tag as **switch / port**. For example, server 01 connects to A1 / 09 and B1 / 09. Server 09 starts the second rack at A2 / 09 and B2 / 09. Both racks use the [same port map](#wire-one-group).
+
+**The SRV labels show one way to allocate space.** Each shelf supplies 16 TB to four servers in these drawings. The [completed example](#allocation-screens) instead assigns 8 TB to all eight servers from each shelf. Both use the same cables. [Choose one allocation](#assign-the-space) before entering values.
 
 ### Group 1 · servers 01–08
 
-![Front view of group 1 with servers 01–04 above A1, shelves 01 and 02 between switches, and servers 05–08 below B1](images/san/rack-1.png)
+[Open Group 1 at full size](images/san/madeep-group-1.webp) · A1 and B1 · 128 TB
+
+![Group 1 rack with servers 01–04 above A1 and 05–08 below B1. Shelf 01 is labeled for servers 01–04 and shelf 02 for servers 05–08.](images/san/madeep-group-1.webp)
 
 ### Group 2 · servers 09–16
 
-![Front view of group 2 with servers 09–12 above A2, shelves 03 and 04 between switches, and servers 13–16 below B2](images/san/rack-2.png)
+[Open Group 2 at full size](images/san/madeep-group-2.webp) · A2 and B2 · 128 TB
+
+![Group 2 rack with servers 09–12 above A2 and 13–16 below B2. Shelf 03 is labeled for servers 09–12 and shelf 04 for servers 13–16.](images/san/madeep-group-2.webp)
 
 ## Assign the space
 
-1. Install an HBA in each server’s expansion slot. Keep the RJ45 Ethernet jacks on the compute network. Power on the shelves and switches.
-2. On each shelf, look for all eight intended servers. Check both paths on the performance screen. If only one server is missing, check that server’s HBA before rewiring a shelf.
-3. Assign **8 TB to each of the eight servers on each shelf in its group**. If the field uses decimal GB, enter 8,000 and confirm it displays 8 TB. Assignments are per shelf and server, never per cable.
-4. Check the totals below. Verify the first group before buying the second set of disks.
+Install one HBA per server and power on the equipment. Each shelf should list all eight servers in its group, even when only four receive storage. Check for two paths per server before assigning space.
 
-| Shelf | Server list | Per listed server | Shelf total |
-| --- | --- | ---: | ---: |
-| 01 | 01–08 | 8 TB | 64 TB |
-| 02 | 01–08 | 8 TB | 64 TB |
-| 03 | 09–16 | 8 TB | 64 TB |
-| 04 | 09–16 | 8 TB | 64 TB |
+Choose **one column** for all four shelves. Each row totals 64 TB. Leave unlisted servers at zero on that shelf.
 
-The first two shelves give each server 8 + 8 = 16 TB. The other group repeats that split. At the request screen, look for 128 TB at full performance after one group and **256 TB on 16 servers** after both. Check the wall’s 100,000 App 1 IOPS separately.
+| Shelf | Rack drawings · 16 TB each | Completed setup · 8 TB each |
+| --- | --- | --- |
+| 01 | Servers 01–04 | Servers 01–08 |
+| 02 | Servers 05–08 | Servers 01–08 |
+| 03 | Servers 09–12 | Servers 09–16 |
+| 04 | Servers 13–16 | Servers 09–16 |
+
+For example, server 05 receives **16 TB from shelf 02** in the rack drawing. In the completed setup it receives **8 TB from shelf 01 and 8 TB from shelf 02**. Enter the amount once per server on each selected shelf. The two HBA cables carry that allocation together.
+
+For the completed setup, use the [Group 1 drawing](images/san/rack-1.png), [Group 2 drawing](images/san/rack-2.png) or [printable rack pair](images/san/rack.pdf) with eight-server shelf labels.
+
+Check the request for **128 TB at full performance** after the first group and **256 TB on 16 servers** after both. Only the split allocation has been verified here. Check App 1’s 100,000 IOPS requirement separately.
 
 ## Allocation screens
 
@@ -183,7 +192,7 @@ In the working example, the same server showed **8 / 32 Gbit/s (2 paths)** on on
 - **Assigned space is high but progress is low.** Check the app, HBA, number of paths and per-server performance. Buying more disks will not fix a saturated path.
 - **One path disappears.** Trace the two HBA cables to different switches, then check the shelf’s links to both switches.
 - **Before claiming redundancy**, test on a copy of the save. Disable A1, check that the first group still contributes 128 TB, restore A1 and repeat for B1. Repeat for the second group. A surviving switch needs to carry 128 Gbit/s of demand, including 64 Gbit/s from each shelf. This failover result has not been verified.
-- **A whole shelf goes offline.** Each affected server loses access to the 8 TB assigned from that shelf. N+2 protects disks within a shelf. Splitting allocations across shelves does not create a replica.
+- **A whole shelf goes offline.** With the split allocation, eight servers each lose access to 8 TB. With the four-server allocation, four servers each lose access to 16 TB. N+2 protects disks within a shelf. Splitting allocations across shelves does not create a replica.
 
 ## Earlier compact designs
 

@@ -44,7 +44,13 @@ Use two groups of eight App 1 servers. On each group’s two shelves, assign 8 T
 
 [Rack diagrams and port IDs](../Storage.md#rack-diagrams) · [Shelf settings](../Storage.md#shelf-settings) · [Allocation screens](../Storage.md#allocation-screens)
 
-![Madeep App 1 wiring with two independent groups of eight servers, two shelves and two switches each](../images/san/overview.png)
+| [Group 1 · Servers 01–08](../images/san/madeep-group-1.webp) | [Group 2 · Servers 09–16](../images/san/madeep-group-2.webp) |
+| :---: | :---: |
+| [![A1 and B1 with shelves 01 and 02](../images/san/madeep-group-1.webp)](../images/san/madeep-group-1.webp) | [![A2 and B2 with shelves 03 and 04](../images/san/madeep-group-2.webp)](../images/san/madeep-group-2.webp) |
+
+Select a rack to enlarge it. The shelf labels show an alternative assignment of 16 TB each to four servers per shelf. To reproduce the completed setup, follow the same cables and [split each server’s 16 TB across both shelves](../Storage.md#assign-the-space).
+
+[View both groups and all 64 fiber runs](../images/san/overview.png)
 
 ### Completed storage request
 
