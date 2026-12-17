@@ -132,6 +132,8 @@ The menu pairs odd IDs on the left with even IDs on the right. The rack drawings
 
 ## Rack diagrams
 
+Building Customer 11? Use the [Flat Earth Servers rack diagrams](customers/11-flat-earth-servers.md#rack-diagrams) for VLAN 1113 and the matching server addresses.
+
 Each rack uses **32 fibers**. Connect each server’s left HBA port to switch A and its right HBA port to switch B. Leave the two switches independent. The small dark Ethernet jacks beside the HBA stay on the compute network.
 
 Read each tag as **switch / port**. For example, server 01 connects to A1 / 09 and B1 / 09. Server 09 starts the second rack at A2 / 09 and B2 / 09. Both racks use the [same port map](#wire-one-group).

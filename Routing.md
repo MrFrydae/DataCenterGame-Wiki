@@ -56,7 +56,11 @@ Click the customer number to open its build plan. The first three network column
 | [11](customers/11-flat-earth-servers.md) | 1 | 1111 | `10.11.20.0/24` | 677 | `69.2.12.0/27` | `69.2.12.1` | App route |
 | [11](customers/11-flat-earth-servers.md) | 2 | 1112 | `10.11.30.0/24` | 720 | `69.2.13.0/27` | `69.2.13.1` | App route |
 
-For Flat Earth Servers, create VLAN **1111** as the new dedicated App 1 subnet. Route it to **677**. The same servers can contribute toward the [subnet and storage requests](customers/11-flat-earth-servers.md#app-1-requests).
+For Flat Earth Servers, create VLAN **1111** as the new dedicated App 1 subnet. Route it to **677**. Keep 60,000 IOPS on the subnet credited by the request.
+
+### Fourth subnet for Flat Earth Servers
+
+For the [two storage racks](customers/11-flat-earth-servers.md#rack-diagrams), add a second App 1 source on VLAN **1113**, subnet `10.11.21.0/24`, gateway `10.11.21.1`. Target VLAN **677**, wall network `69.2.12.0/27`, wall gateway `69.2.12.1`. Test [one storage server](customers/11-flat-earth-servers.md#san-storage) before moving both groups. This optional route is separate from the 22 primary routes above.
 
 ## Move one server first
 
