@@ -13,6 +13,8 @@
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 15 servers producing 159,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
 
+![FakeNews Daily customer wall showing server count, delivered IOPS and the app network settings](../images/customers/05.webp)
+
 ## Suggested routes
 
 | App | Source VLAN | Server subnet | Server gateway | Example target VLAN | Example wall subnet | Route type |
@@ -27,3 +29,5 @@ Use mask `255.255.255.0` for these server subnets and start hosts at `.11`. Read
 Build the Internet path for App 0 first. Use source 10.5.10.0/24, keep the App 0 wall VLAN as the route target, and enter the firewall address as the target IP. Allow TCP destination port 443 from this source. Connect the firewall output to the Internet device.
 
 Keep App 1 on its own route. The recorded request passed the route, firewall rule and reachability checks. If only reachability is red, trace the firewall output and the Internet device before changing the rule.
+
+![FakeNews Daily completed App 0 Internet access request showing route, TCP 443 and Internet reachability all passed](../images/requests/05-internet.webp)

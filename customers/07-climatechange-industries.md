@@ -13,6 +13,8 @@
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 18 servers producing 195,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
 
+![ClimateChange Industries customer wall showing server count, delivered IOPS and the app network settings](../images/customers/07.webp)
+
 ## Suggested routes
 
 | App | Source VLAN | Server subnet | Server gateway | Example target VLAN | Example wall subnet | Route type |
@@ -27,3 +29,5 @@ Use mask `255.255.255.0` for these server subnets and start hosts at `.11`. Read
 Reserve the blue App 1 route for the dedicated network. Put nine 5,000 IOPS servers or four 12,000 IOPS servers there to cover the 45,000 threshold. Bring App 1 to 90,000 total and leave App 0 at 100,000 or more.
 
 The request showed 94,000 / 45,000 IOPS with the route accepted. Both app icons can look similar. Use the blue marker and the wall VLAN to verify the right app.
+
+![ClimateChange Industries completed App 1 dedicated subnet request showing 94,000 of 45,000 IOPS in the dedicated subnet](../images/requests/07-subnet.webp)

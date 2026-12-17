@@ -12,6 +12,8 @@
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 10 servers producing 106,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
 
+![UFO Download Station customer wall showing server count, delivered IOPS and the app network settings](../images/customers/03.webp)
+
 ## Suggested routes
 
 | App | Source VLAN | Server subnet | Server gateway | Example target VLAN | Example wall subnet | Route type |
@@ -25,3 +27,5 @@ Use mask `255.255.255.0` for these server subnets and start hosts at `.11`. Read
 Stage all 100,000 IOPS for App 0. For the dedicated subnet, put at least 50,000 IOPS on the new routed network. Ten 5,000 IOPS servers or five 12,000 IOPS servers clear that threshold. Putting the entire app there simplifies future moves.
 
 The successful request showed 106,000 / 50,000 IOPS and a green route. The wall still needs 100,000. If the request clears while the wall stays red, add capacity to App 0.
+
+![UFO Download Station completed App 0 dedicated subnet request showing 106,000 of 50,000 IOPS in the dedicated subnet](../images/requests/03-subnet.webp)

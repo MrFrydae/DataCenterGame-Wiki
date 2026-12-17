@@ -14,6 +14,8 @@
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 41 servers producing 359,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
 
+![Madeep customer wall showing server count, delivered IOPS and the app network settings](../images/customers/10.webp)
+
 ## Suggested routes
 
 | App | Source VLAN | Server subnet | Server gateway | Example target VLAN | Example wall subnet | Route type |
@@ -26,9 +28,19 @@ Use mask `255.255.255.0` for these server subnets and start hosts at `.11`. Read
 
 ## App 1 · 256 TB and App 2 · TCP 443
 
-There are two separate requests. For App 2, point the route at the firewall, retain the magenta customer VLAN, allow TCP 443 and connect the firewall output to the Internet device. For App 1, distribute 256 TB across 16 servers. Both requests were completed.
+### App 2 Internet access
+
+For App 2, point the route at the firewall, retain the magenta customer VLAN, allow TCP 443 and connect the firewall output to the Internet device.
+
+![Madeep completed App 2 Internet access request showing route, TCP 443 and Internet reachability all passed](../images/requests/10-internet.webp)
+
+### App 1 storage
+
+For App 1, distribute 256 TB across 16 servers. Both requests were completed.
 
 Use two groups of eight App 1 servers. On each group’s two shelves, assign 8 TB per server per shelf. Each server receives 16 TB and each shelf supplies 64 TB. Verify 128 TB at full performance after the first group and 256 TB after both. Keep App 1 at 100,000 IOPS as well. Sixteen 5,000 IOPS machines supply only 80,000, so add 20,000 or use faster machines.
+
+![Madeep completed App 1 storage request showing 256 TB at full performance across 16 servers](../images/requests/10-storage.webp)
 
 ## Separate SAN location
 

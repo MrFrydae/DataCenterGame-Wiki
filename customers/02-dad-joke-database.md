@@ -12,6 +12,8 @@
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 9 servers producing 101,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
 
+![Dad Joke Database customer wall showing server count, delivered IOPS and the app network settings](../images/customers/02.webp)
+
 ## Suggested routes
 
 | App | Source VLAN | Server subnet | Server gateway | Example target VLAN | Example wall subnet | Route type |

@@ -12,6 +12,8 @@
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 5 servers producing 53,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
 
+![Bermuda Triangle Backup customer wall showing server count, delivered IOPS and the app network settings](../images/customers/01.webp)
+
 ## Suggested routes
 
 | App | Source VLAN | Server subnet | Server gateway | Example target VLAN | Example wall subnet | Route type |
