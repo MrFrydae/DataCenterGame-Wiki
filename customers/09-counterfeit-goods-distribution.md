@@ -6,7 +6,7 @@
 
 ![Counterfeit Goods Distribution — App 0 requires 120,000 IOPS, App 1 requires 80,000 IOPS, App 2 requires 90,000 IOPS](../images/profiles/09.png)
 
-*Wiki illustration. Check the subnet, gateway and VLAN on your own customer wall.*
+*In-game artwork. Network values are examples. Check the subnet, gateway and VLAN on your own customer wall.*
 
 ## Capacity before signing
 

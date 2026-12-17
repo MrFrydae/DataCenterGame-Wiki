@@ -6,7 +6,7 @@
 
 ![UFO Download Station — App 0 requires 100,000 IOPS](../images/profiles/03.png)
 
-*Wiki illustration. Check the subnet, gateway and VLAN on your own customer wall.*
+*In-game artwork. Network values are examples. Check the subnet, gateway and VLAN on your own customer wall.*
 
 ## Capacity before signing
 

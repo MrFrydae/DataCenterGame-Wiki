@@ -6,7 +6,7 @@
 
 ![Madeep — App 0 requires 140,000 IOPS, App 1 requires 100,000 IOPS, App 2 requires 110,000 IOPS](../images/profiles/10.png)
 
-*Wiki illustration. Check the subnet, gateway and VLAN on your own customer wall.*
+*In-game artwork. Network values are examples. Check the subnet, gateway and VLAN on your own customer wall.*
 
 ## Capacity before signing
 

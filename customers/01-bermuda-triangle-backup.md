@@ -6,7 +6,7 @@
 
 ![Bermuda Triangle Backup — App 0 requires 40,000 IOPS](../images/profiles/01.png)
 
-*Wiki illustration. Check the subnet, gateway and VLAN on your own customer wall.*
+*In-game artwork. Network values are examples. Check the subnet, gateway and VLAN on your own customer wall.*
 
 ## Capacity before signing
 

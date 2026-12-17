@@ -6,7 +6,7 @@
 
 ![Pollution Plus — App 0 requires 100,000 IOPS, App 1 requires 70,000 IOPS](../images/profiles/06.png)
 
-*Wiki illustration. Check the subnet, gateway and VLAN on your own customer wall.*
+*In-game artwork. Network values are examples. Check the subnet, gateway and VLAN on your own customer wall.*
 
 ## Capacity before signing
 

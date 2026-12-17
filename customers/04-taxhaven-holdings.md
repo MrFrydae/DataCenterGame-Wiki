@@ -6,7 +6,7 @@
 
 ![TaxHaven Holdings — App 0 requires 120,000 IOPS](../images/profiles/04.png)
 
-*Wiki illustration. Check the subnet, gateway and VLAN on your own customer wall.*
+*In-game artwork. Network values are examples. Check the subnet, gateway and VLAN on your own customer wall.*
 
 ## Capacity before signing
 
