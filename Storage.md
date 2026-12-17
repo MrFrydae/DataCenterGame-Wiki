@@ -8,6 +8,20 @@ The design below uses two identical groups of eight servers. Each group needs 12
 
 [Shelf settings](#shelf-settings) · [Wiring overview](#wire-one-group) · [Rack diagrams](#rack-diagrams) · [Allocation screens](#allocation-screens) · [Failover test](#performance-and-failure-tests)
 
+## SAN limits from the in-game tutorial
+
+Storage requests can start with customer 10. Check the requested app before buying hardware. Only **System X and RISC** servers accept an HBA, with one card per server. Keep each server powered on and assigned to the correct customer and app network.
+
+| Component | Ports | Full-performance limit |
+| --- | --- | --- |
+| Server HBA | 2 × 16 Gbit/s | 16 TB on one path, up to 32 TB on two |
+| SAN switch | 16 × 32 Gbit/s | Each link runs at the slower endpoint’s speed |
+| Storage shelf | 8 × 32 Gbit/s | Up to 256 TB across all eight links |
+
+Use fiber directly without SFP modules. Dedicate each patch-panel pair to either SAN or LAN. If you trunk links between SAN switches, all selected ports must lead to the same peer switch. Keep the two independent paths in this build separate.
+
+The game budgets 1 Gbit/s for each assigned TB and splits traffic evenly across paths. A busy path can limit the server even when the other path has spare bandwidth. A saturated server drops out of the full-performance count.
+
 ## Shopping list
 
 | Equipment | One group | Both groups |
@@ -26,7 +40,7 @@ Allow 8U per group for the two 3U shelves and two 1U SAN switches. If eight 3U s
 
 The shelf screen distinguishes raw disk space, protection, usable capacity, and effective capacity after data reduction. With four 7.68 TB drives the screen reported 30.72 TB, no protection and no data reduction. At six matching drives it enabled N+2 distributed parity and 2.5× reduction.
 
-For a protected shelf of equal-size drives with those settings, calculate **(disk count − 2) × disk size × 2.5**. Do not apply this shortcut below six drives or assume it holds for mixed sizes. Check the shelf readout before ordering four sets.
+For a protected shelf of equal-size drives with those settings, calculate **(disk count − 2) × disk size × 2.5**. For mixed sizes, subtract the capacity of the two largest disks from raw capacity before multiplying by 2.5. The tutorial’s full shelf of sixteen 7.68 TB drives offers 268.8 TB effective, but only 256 TB can run at full speed. Check the shelf readout before ordering four sets.
 
 | Disk size | Unit price | Drives per shelf | Effective TB | Cost for four shelves | Evidence |
 | --- | ---: | ---: | ---: | ---: | --- |

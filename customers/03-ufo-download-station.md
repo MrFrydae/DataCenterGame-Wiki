@@ -4,6 +4,10 @@
 
 **100,000 IOPS across 1 app** · SFP+ customer connection
 
+![UFO Download Station — App 0 requires 100,000 IOPS](../images/profiles/03.png)
+
+*Wiki illustration. Check the subnet, gateway and VLAN on your own customer wall.*
+
 ## Capacity before signing
 
 | App | Workload icon | Required IOPS | At 5,000 each | At 12,000 each |
@@ -11,8 +15,6 @@
 | 0 · Yellow | Connected dots | 100,000 | 20 | 9 |
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 10 servers producing 106,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
-
-![UFO Download Station customer wall showing server count, delivered IOPS and the app network settings](../images/customers/03.webp)
 
 ## Suggested routes
 

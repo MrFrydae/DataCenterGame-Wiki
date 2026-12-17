@@ -4,6 +4,10 @@
 
 **120,000 IOPS across 1 app** · SFP+ customer connection
 
+![TaxHaven Holdings — App 0 requires 120,000 IOPS](../images/profiles/04.png)
+
+*Wiki illustration. Check the subnet, gateway and VLAN on your own customer wall.*
+
 ## Capacity before signing
 
 | App | Workload icon | Required IOPS | At 5,000 each | At 12,000 each |
@@ -11,8 +15,6 @@
 | 0 · Yellow | Stacked disks | 120,000 | 24 | 10 |
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 11 servers producing 125,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
-
-![TaxHaven Holdings customer wall showing server count, delivered IOPS and the app network settings](../images/customers/04.webp)
 
 ## Suggested routes
 

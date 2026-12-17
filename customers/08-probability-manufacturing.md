@@ -4,6 +4,10 @@
 
 **240,000 IOPS across 3 apps** · SFP+ customer connection
 
+![Probability Manufacturing — App 0 requires 100,000 IOPS, App 1 requires 70,000 IOPS, App 2 requires 70,000 IOPS](../images/profiles/08.png)
+
+*Wiki illustration. Check the subnet, gateway and VLAN on your own customer wall.*
+
 ## Capacity before signing
 
 | App | Workload icon | Required IOPS | At 5,000 each | At 12,000 each |
@@ -13,8 +17,6 @@
 | 2 · Magenta | Stacked disks | 70,000 | 14 | 6 |
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 24 servers producing 260,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
-
-![Probability Manufacturing customer wall showing server count, delivered IOPS and the app network settings](../images/customers/08.webp)
 
 ## Suggested routes
 

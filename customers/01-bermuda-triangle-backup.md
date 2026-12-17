@@ -4,6 +4,10 @@
 
 **40,000 IOPS across 1 app** · SFP+ customer connection
 
+![Bermuda Triangle Backup — App 0 requires 40,000 IOPS](../images/profiles/01.png)
+
+*Wiki illustration. Check the subnet, gateway and VLAN on your own customer wall.*
+
 ## Capacity before signing
 
 | App | Workload icon | Required IOPS | At 5,000 each | At 12,000 each |
@@ -11,8 +15,6 @@
 | 0 · Yellow | Gear | 40,000 | 8 | 4 |
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 5 servers producing 53,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
-
-![Bermuda Triangle Backup customer wall showing server count, delivered IOPS and the app network settings](../images/customers/01.webp)
 
 ## Suggested routes
 

@@ -4,6 +4,10 @@
 
 **350,000 IOPS across 3 apps** · SFP+ customer connection
 
+![Madeep — App 0 requires 140,000 IOPS, App 1 requires 100,000 IOPS, App 2 requires 110,000 IOPS](../images/profiles/10.png)
+
+*Wiki illustration. Check the subnet, gateway and VLAN on your own customer wall.*
+
 ## Capacity before signing
 
 | App | Workload icon | Required IOPS | At 5,000 each | At 12,000 each |
@@ -13,8 +17,6 @@
 | 2 · Magenta | Interlocking loops | 110,000 | 22 | 10 |
 
 The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 41 servers producing 359,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
-
-![Madeep customer wall showing server count, delivered IOPS and the app network settings](../images/customers/10.webp)
 
 ## Suggested routes
 
