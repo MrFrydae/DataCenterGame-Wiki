@@ -27,7 +27,7 @@ For customer number **C** and zero-based app number **A**, use source VLAN `1000
 
 For an ordinary **app route**, select the customer app VLAN. If the form asks for the customer gateway, use the gateway on that app’s wall. For **Firewall IP**, keep the customer VLAN but set the route’s **target IP to the reachable firewall address**. The example wall gateway is listed for identification. It is not the firewall address.
 
-## All 19 routes
+## All 22 routes
 
 Click the customer number to open its build plan. The first three network columns after App describe the proposed source and observed wall VLAN. Check the destination on your own wall.
 
@@ -52,6 +52,11 @@ Click the customer number to open its build plan. The first three network column
 | [10](customers/10-madeep.md) | 0 | 1100 | `10.10.10.0/24` | 646 | `192.20.12.0/27` | `192.20.12.1` | App route |
 | [10](customers/10-madeep.md) | 1 | 1101 | `10.10.20.0/24` | 364 | `69.4.13.0/27` | `69.4.13.1` | App route |
 | [10](customers/10-madeep.md) | 2 | 1102 | `10.10.30.0/24` | 891 | `168.10.12.0/27` | `168.10.12.1` | Firewall IP |
+| [11](customers/11-flat-earth-servers.md) | 0 | 1110 | `10.11.10.0/24` | 780 | `69.69.11.0/26` | `69.69.11.1` | App route |
+| [11](customers/11-flat-earth-servers.md) | 1 | 1111 | `10.11.20.0/24` | 677 | `69.2.12.0/27` | `69.2.12.1` | App route |
+| [11](customers/11-flat-earth-servers.md) | 2 | 1112 | `10.11.30.0/24` | 720 | `69.2.13.0/27` | `69.2.13.1` | App route |
+
+For Flat Earth Servers, create VLAN **1111** as the new dedicated App 1 subnet. Route it to **677**. The same servers can contribute toward the [subnet and storage requests](customers/11-flat-earth-servers.md#app-1-requests).
 
 ## Move one server first
 
@@ -61,7 +66,7 @@ Click the customer number to open its build plan. The first three network column
 4. Move the remaining machines in batches. If the customer was already live, leave enough output online during the move.
 5. Repeat the route check on the backup path. Test one link at a time and restore service between tests.
 
-**Mask reference** · /24 = 255.255.255.0, /27 = 255.255.255.224, /28 = 255.255.255.240. These examples use /24 on the server side even when the wall says /27 or /28.
+**Mask reference** · /24 = 255.255.255.0, /26 = 255.255.255.192, /27 = 255.255.255.224, /28 = 255.255.255.240. These examples use /24 on the server side even when the wall says /26, /27 or /28.
 
 ## Common mistakes
 

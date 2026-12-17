@@ -2,7 +2,7 @@
 
 A field guide to Waseku’s **Data Center**. Start with the customer wall, size each app, then open the service request card. A green wall can still leave you with a 25% income penalty for each unfinished request.
 
-**Scope** · The reference run covers the first ten customers on version 1.2.1. Numbers in the requirements table come from the right side of each app’s speed display. Customer order follows this run. Match by name and check your own wall before buying gear.
+**Scope** · The reference run covers the first eleven customers. Numbers in the requirements table come from the right side of each app’s speed display. Customer order follows this run. Match by name and check your own wall before buying gear.
 
 ## Find a customer
 
@@ -22,8 +22,9 @@ Click a customer for compatible-server sizing examples, subnet and VLAN suggesti
 | 08 | [<img src="images/logos/08-probability-manufacturing.webp" alt="Probability Manufacturing" width="36">](images/logos/08-probability-manufacturing.webp) [Probability Manufacturing](customers/08-probability-manufacturing.md) | 100,000 | 70,000 | 70,000 | 240,000 | None recorded |
 | 09 | [<img src="images/logos/09-counterfeit-goods-distribution.webp" alt="Counterfeit Goods Distribution" width="36">](images/logos/09-counterfeit-goods-distribution.webp) [Counterfeit Goods Distribution](customers/09-counterfeit-goods-distribution.md) | 120,000 | 80,000 | 90,000 | 290,000 | App 1 · dedicated 40,000 IOPS |
 | 10 | [<img src="images/logos/10-madeep.webp" alt="Madeep" width="36">](images/logos/10-madeep.webp) [Madeep](customers/10-madeep.md) | 140,000 | 100,000 | 110,000 | 350,000 | App 1 · 256 TB and App 2 · TCP 443 |
+| 11 | [<img src="images/logos/11-flat-earth-servers.webp" alt="Flat Earth Servers" width="36">](images/logos/11-flat-earth-servers.webp) [Flat Earth Servers](customers/11-flat-earth-servers.md) | 160,000 | 120,000 | 130,000 | 410,000 | App 1 · dedicated 60,000 IOPS and 256 TB (both open) |
 
-Together these 19 apps require **1,730,000 IOPS**. “None recorded” means no card was captured for that customer. Check your own request list for additional objectives.
+Together these 22 apps require **2,140,000 IOPS**. “None recorded” means no card was captured for that customer. Check your own request list for additional objectives.
 
 ## Plan the build
 
@@ -31,8 +32,8 @@ Together these 19 apps require **1,730,000 IOPS**. “None recorded” means no 
 | --- | --- |
 | [Floor plan and racks](Floor-plan.md) | Find any position in the 16 × 32 grid, number the seven blocks and budget 47U racks. |
 | [Customer connections and redundancy](Networking.md) | Choose SFP+ or QSFP, wire both paths and test a failed aggregation switch. |
-| [Subnets and routes](Routing.md) | Look up all 19 app routes and adapt the example addresses to your save. |
-| [Service request checklist](Requests.md) | See six completed requests, the exact targets and how to diagnose a red check. |
+| [Subnets and routes](Routing.md) | Look up all 22 app routes and adapt the example addresses to your save. |
+| [Service request checklist](Requests.md) | See six completed requests, two open requests, the exact targets and how to diagnose a red check. |
 | [SAN and storage](Storage.md) | Reproduce a 256 TB allocation, plan the drive purchase and cable two groups of eight servers. |
 
 ## Read a customer wall

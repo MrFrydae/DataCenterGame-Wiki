@@ -2,7 +2,7 @@
 
 [Customer index](README.md) · [Routes](Routing.md) · [Storage](Storage.md)
 
-Each of the six cards below showed a **10,000 reward**. Each unfinished request reduces that customer’s income by **25%**. Madeep showed a 50% penalty while both requests were open. A customer with an otherwise healthy wall can still be losing income.
+Each of the eight cards below showed a **10,000 reward**. Each unfinished request reduces that customer’s income by **25%**. Madeep showed a 50% penalty while both requests were open. A customer with an otherwise healthy wall can still be losing income.
 
 ## Completed examples
 
@@ -15,6 +15,15 @@ Each of the six cards below showed a **10,000 reward**. Each unfinished request 
 | [Madeep](customers/10-madeep.md) | 2 | Internet access over TCP 443 | Route, rule and reachability OK |
 | [Madeep](customers/10-madeep.md) | 1 | 256 TB at full performance | 256 TB / 256 TB, 16 servers |
 
+## Open requests
+
+Both [Flat Earth Servers](customers/11-flat-earth-servers.md) requests target **App 1**. The captured screen shows a combined 50% income penalty.
+
+| Request | Goal | At capture |
+| --- | --- | --- |
+| [Dedicated subnet](customers/11-flat-earth-servers.md#dedicated-subnet) | Route to App 1 and deliver 60,000 IOPS on the new subnet | Route pending, 0 IOPS |
+| [SAN storage](customers/11-flat-earth-servers.md#san-storage) | 256 TB at full performance | 0 GB, 0 assigned servers |
+
 ## Dedicated subnet
 
 Reserve a free VLAN and enough compatible machines before signing. When the request appears, create a fresh subnet on the router, route it to the named app, then move the required performance into that subnet.
@@ -24,6 +33,7 @@ Reserve a free VLAN and enough compatible machines before signing. When the requ
 | UFO Download Station | 100,000 | 50,000 | 10 |
 | ClimateChange Industries | 90,000 | 45,000 | 9 |
 | Counterfeit Goods Distribution | 80,000 | 40,000 | 8 |
+| Flat Earth Servers | 120,000 | 60,000 | 12 |
 
 The request threshold is part of the app’s workload. UFO can run its entire 100,000 on the dedicated subnet. You do not need 150,000. If the route is green but the request counter is low, inspect which servers actually moved and whether they are contributing to the right app.
 
