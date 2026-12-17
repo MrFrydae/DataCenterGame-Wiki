@@ -1,0 +1,47 @@
+# Data Center · Player wiki
+
+A field guide to Waseku’s **Data Center**. Start with the customer wall, size each app, then open the service request card. A green wall can still leave you with a 25% income penalty for each unfinished request.
+
+**Scope** · The reference run covers the first ten customers on version 1.2.1. Numbers in the requirements table come from the right side of each app’s speed display. Customer order follows this run. Match by name and check your own wall before buying gear.
+
+## Find a customer
+
+Click a customer for compatible-server sizing examples, subnet and VLAN suggestions, and a plan for the next request. All figures in the three app columns are required IOPS.
+
+| # | Customer | App 0 | App 1 | App 2 | Total IOPS | Service requests seen |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| 01 | [Bermuda Triangle Backup](customers/01-bermuda-triangle-backup.md) | 40,000 | — | — | 40,000 | None recorded |
+| 02 | [Dad Joke Database](customers/02-dad-joke-database.md) | 80,000 | — | — | 80,000 | None recorded |
+| 03 | [UFO Download Station](customers/03-ufo-download-station.md) | 100,000 | — | — | 100,000 | App 0 · dedicated 50,000 IOPS |
+| 04 | [TaxHaven Holdings](customers/04-taxhaven-holdings.md) | 120,000 | — | — | 120,000 | None recorded |
+| 05 | [FakeNews Daily](customers/05-fakenews-daily.md) | 100,000 | 50,000 | — | 150,000 | App 0 · TCP 443 |
+| 06 | [Pollution Plus](customers/06-pollution-plus.md) | 100,000 | 70,000 | — | 170,000 | None recorded |
+| 07 | [ClimateChange Industries](customers/07-climatechange-industries.md) | 100,000 | 90,000 | — | 190,000 | App 1 · dedicated 45,000 IOPS |
+| 08 | [Probability Manufacturing](customers/08-probability-manufacturing.md) | 100,000 | 70,000 | 70,000 | 240,000 | None recorded |
+| 09 | [Counterfeit Goods Distribution](customers/09-counterfeit-goods-distribution.md) | 120,000 | 80,000 | 90,000 | 290,000 | App 1 · dedicated 40,000 IOPS |
+| 10 | [Madeep](customers/10-madeep.md) | 140,000 | 100,000 | 110,000 | 350,000 | App 1 · 256 TB and App 2 · TCP 443 |
+
+Together these 19 apps require **1,730,000 IOPS**. “None recorded” means no card was captured for that customer. Check your own request list for additional objectives.
+
+## Plan the build
+
+| Guide | What you can do with it |
+| --- | --- |
+| [Floor plan and racks](Floor-plan.md) | Find any position in the 16 × 32 grid, number the seven blocks and budget 47U racks. |
+| [Customer connections and redundancy](Networking.md) | Choose SFP+ or QSFP, wire both paths and test a failed aggregation switch. |
+| [Subnets and routes](Routing.md) | Look up all 19 app routes and adapt the example addresses to your save. |
+| [Service request checklist](Requests.md) | See six completed requests, the exact targets and how to diagnose a red check. |
+| [SAN and storage](Storage.md) | Reproduce a 256 TB allocation, plan the drive purchase and cable two groups of eight servers. |
+
+## Read a customer wall
+
+1. **Identify the app.** The yellow hexagon is App 0, the blue circle is App 1 and the magenta triangle is App 2. The nearby icon identifies the workload. Match the server type to that icon.
+2. **Read both speeds.** On a line showing 106,000 / 100,000 IOPS, the app has 6,000 spare. The large total above the ports combines all apps. One app’s surplus cannot cover another app’s deficit.
+3. **Size each pool separately.** Divide required IOPS by the output of a compatible server and round up. For mixed hardware, add the actual contributions. Leave spare capacity if a failed server would put an app below its target.
+4. **Record the customer VLAN, subnet and gateway for every app.** You choose your own server networks. The example wall values come from a single save. Whether they vary between saves is unconfirmed.
+5. **Check the connection panel.** Customers 01–10 have SFP+ only. From customer 11 onward the reported layout is 16 SFP+ and 4 QSFP ports. Reserve the appropriate modules before connecting a new wall.
+6. **Check both screens.** Confirm every app shows OK and every requested step is green. A storage request can remain incomplete even when all the requested space has been assigned.
+
+## What the numbers mean
+
+The customer walls, request results and storage readouts are observations from play. The VLAN scheme, cable colors, rack labels and port maps are suggested designs. Where a calculation depends on hardware behavior, the guide includes a way to test it. If a later version differs, record the version, customer, app, required value and final progress counter when submitting a correction.

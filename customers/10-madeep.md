@@ -1,0 +1,37 @@
+# 10 · Madeep
+
+[Customer index](../README.md) · [Route planner](../Routing.md) · [Service requests](../Requests.md)
+
+**350,000 IOPS across 3 apps** · SFP+ customer connection
+
+## Capacity before signing
+
+| App | Workload icon | Required IOPS | At 5,000 each | At 12,000 each |
+| --- | --- | ---: | ---: | ---: |
+| 0 · Yellow | Interlocking loops | 140,000 | 28 | 12 |
+| 1 · Blue | Two overlapping petals | 100,000 | 20 | 9 |
+| 2 · Magenta | Interlocking loops | 110,000 | 22 | 10 |
+
+The last two columns are alternative sizing examples using compatible servers. Round up per app. One working setup had 41 servers producing 359,000 IOPS across this customer. The minimum machine count depends on the equipment you use.
+
+## Suggested routes
+
+| App | Source VLAN | Server subnet | Server gateway | Example target VLAN | Example wall subnet | Route type |
+| --- | ---: | --- | --- | ---: | --- | --- |
+| 0 | 1100 | `10.10.10.0/24` | `10.10.10.1` | 646 | `192.20.12.0/27` | App route |
+| 1 | 1101 | `10.10.20.0/24` | `10.10.20.1` | 364 | `69.4.13.0/27` | App route |
+| 2 | 1102 | `10.10.30.0/24` | `10.10.30.1` | 891 | `168.10.12.0/27` | Firewall IP |
+
+Use mask `255.255.255.0` for these server subnets and start hosts at `.11`. Read the target VLAN and subnet from your own wall. For a firewall route, enter the firewall IP in the route’s target IP field. [Check the field mapping](../Routing.md) before moving servers.
+
+## App 1 · 256 TB and App 2 · TCP 443
+
+There are two separate requests. For App 2, point the route at the firewall, retain the magenta customer VLAN, allow TCP 443 and connect the firewall output to the Internet device. For App 1, distribute 256 TB across 16 servers. Both requests were completed.
+
+Use two groups of eight App 1 servers. On each group’s two shelves, assign 8 TB per server per shelf. Each server receives 16 TB and each shelf supplies 64 TB. Verify 128 TB at full performance after the first group and 256 TB after both. Keep App 1 at 100,000 IOPS as well. Sixteen 5,000 IOPS machines supply only 80,000, so add 20,000 or use faster machines.
+
+## Separate SAN location
+
+If the SAN-backed servers are in a different row, an optional second App 1 source is VLAN **1103**, subnet `10.10.21.0/24`, gateway `10.10.21.1`. Use `.11–.18` for the first eight hosts and `.21–.28` for the second eight. Target the same App 1 wall VLAN as the original route. Test one server first. If both routes cannot coexist, keep the original App 1 source for all of them.
+
+[Open the shelf wiring, drive counts and allocation steps](../Storage.md).
