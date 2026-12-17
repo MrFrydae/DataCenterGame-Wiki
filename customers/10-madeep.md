@@ -40,6 +40,12 @@ For App 1, distribute 256 TB across 16 servers. Both requests were completed.
 
 Use two groups of eight App 1 servers. On each group’s two shelves, assign 8 TB per server per shelf. Each server receives 16 TB and each shelf supplies 64 TB. Verify 128 TB at full performance after the first group and 256 TB after both. Keep App 1 at 100,000 IOPS as well. Sixteen 5,000 IOPS machines supply only 80,000, so add 20,000 or use faster machines.
 
+[Rack diagrams and port IDs](../Storage.md#rack-diagrams) · [Shelf settings](../Storage.md#shelf-settings) · [Allocation screens](../Storage.md#allocation-screens)
+
+![Madeep App 1 wiring with two independent groups of eight servers, two shelves and two switches each](../images/san/overview.png)
+
+### Completed storage request
+
 ![Madeep completed App 1 storage request showing 256 TB at full performance across 16 servers](../images/requests/10-storage.webp)
 
 ## Separate SAN location

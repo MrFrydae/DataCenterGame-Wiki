@@ -6,6 +6,8 @@
 
 The design below uses two identical groups of eight servers. Each group needs 128 TB. Keep the existing compute servers if they have HBA slots. Long SAN cables can connect them to a separate storage rack. For a compact build, place the switches and shelves between the two banks of servers.
 
+[Shelf settings](#shelf-settings) · [Wiring overview](#wire-one-group) · [Rack diagrams](#rack-diagrams) · [Allocation screens](#allocation-screens) · [Failover test](#performance-and-failure-tests)
+
 ## Shopping list
 
 | Equipment | One group | Both groups |
@@ -37,7 +39,29 @@ For a protected shelf of equal-size drives with those settings, calculate **(dis
 
 For ten 3.84 TB disks, the observed shelf had 38.4 TB raw, 7.68 TB reserved, 30.72 TB usable and 76.8 TB effective. Assigning 64 TB used 25.6 TB physically and left 12.8 TB effective free. Across four such shelves, 307.2 TB effective gives 51.2 TB of headroom.
 
+## Shelf settings
+
+Compare the **same 7.68 TB disk size** at four and six drives. The extra two drives enable protection and data reduction. The ten-drive example [below](#allocation-screens) uses smaller 3.84 TB disks.
+
+### Four drives · before protection
+
+The shelf has 30.72 TB raw and effective. The protection line says six disks are required. With data reduction off, the shelf cannot yet supply the planned 64 TB.
+
+![Four 7.68 TB disks with no protection, data reduction off and 30.72 TB effective](images/san/four-disks.webp)
+
+### Six drives · N+2 active
+
+Check for 15.36 TB reserved for protection and 30.72 TB usable. With 2.5× data reduction, the effective figure rises to **76.8 TB**. At this point all eight servers are visible and their assignments are still zero.
+
+![Six 7.68 TB disks with N+2 distributed parity and eight servers awaiting assignments](images/san/six-disks.webp)
+
 ## Wire one group
+
+Each line represents one fiber. Follow the left side for A and the right side for B. Switch ports **01–08** go to the two shelves. Ports **09–16** go to server HBAs. Both shelves in a group serve the same eight machines.
+
+![Both SAN groups showing all 64 links from four shelves through four switches to 16 dual-port servers](images/san/overview.png)
+
+[Open the full-size overview](images/san/overview.png) · [Print the overview](images/san/overview.pdf)
 
 Use A1 and B1 for the first group, A2 and B2 for the second. The following table reads **top to bottom** in the rack. Server numbers are diagram positions. Write down the real labels if you count servers from the bottom.
 
@@ -64,6 +88,15 @@ flowchart TB
 
 Number shelf ports down each column, then move right. The top row reads 1, 3, 5, 7 and the bottom reads 2, 4, 6, 8. This is a wiring convention. Confirm switch IDs against the numbered configuration screen. For this build **leave the two switches independent**. The Create ISL Trunk button is for inter-switch links.
 
+<details>
+<summary>In-game SAN switch menu and port numbering</summary>
+
+The menu pairs odd IDs on the left with even IDs on the right. The rack drawings show the same pairs vertically. Check the first cable against the remote device name before connecting the rest. This screenshot shows the empty switch before wiring.
+
+![Empty 16-port SAN switch menu with odd and even port columns and the two ISL trunk controls](images/san/switch-ports.webp)
+
+</details>
+
 | Switch port | A cable | B cable | Group 1 endpoint | Group 2 endpoint |
 | ---: | --- | --- | --- | --- |
 | 01 | P1 | P5 | Shelf 01 | Shelf 03 |
@@ -83,6 +116,20 @@ Number shelf ports down each column, then move right. The top row reads 1, 3, 5,
 | 15 | Left HBA | Right HBA | Server 07 | Server 15 |
 | 16 | Left HBA | Right HBA | Server 08 | Server 16 |
 
+## Rack diagrams
+
+Read each cable tag as **switch / port**. For example, follow the left HBA of server 01 to A1 / 09 and the right HBA to B1 / 09. The small dark jacks beside the HBA are for Ethernet. The shelf labels show the entire group that can access each shelf.
+
+[Print both rack diagrams](images/san/rack.pdf) · [Open group 1](images/san/rack-1.png) · [Open group 2](images/san/rack-2.png)
+
+### Group 1 · servers 01–08
+
+![Front view of group 1 with servers 01–04 above A1, shelves 01 and 02 between switches, and servers 05–08 below B1](images/san/rack-1.png)
+
+### Group 2 · servers 09–16
+
+![Front view of group 2 with servers 09–12 above A2, shelves 03 and 04 between switches, and servers 13–16 below B2](images/san/rack-2.png)
+
 ## Assign the space
 
 1. Install an HBA in each server’s expansion slot. Keep the RJ45 Ethernet jacks on the compute network. Power on the shelves and switches.
@@ -99,6 +146,20 @@ Number shelf ports down each column, then move right. The top row reads 1, 3, 5,
 
 The first two shelves give each server 8 + 8 = 16 TB. The other group repeats that split. At the request screen, look for 128 TB at full performance after one group and **256 TB on 16 servers** after both. Check the wall’s 100,000 App 1 IOPS separately.
 
+## Allocation screens
+
+Both ten-drive shelves list the same eight servers. Each row reads **8 TB**, so each shelf has **64 TB assigned** and **12.8 TB free**. The selected server appears at the top of both lists. Check its name before comparing the performance lines.
+
+### First shelf · 8 / 32 Gbit/s
+
+![First shelf with ten 3.84 TB disks, 64 TB assigned, and server 1.5.7.4.4 showing 8 of 32 Gbit/s on two paths](images/san/shelf-a.webp)
+
+### Second shelf · 8 / 24 Gbit/s
+
+![Second shelf with the same eight allocations and server 1.5.7.4.4 showing 8 of 24 Gbit/s on two paths](images/san/shelf-b.webp)
+
+After both groups are configured, compare the [completed Madeep request](customers/10-madeep.md#app-1-storage) with your own service screen.
+
 ## Performance and failure tests
 
 The service card gives 32 TB at full performance for a 32 Gbit/s HBA. Eight servers at 32 TB is a theoretical minimum if both paths contribute fully. The 16-server plan assigns 16 TB per server so a single 16 Gbit/s port can carry the intended load, provided the rest of the path also has capacity.
@@ -109,3 +170,24 @@ In the working example, the same server showed **8 / 32 Gbit/s (2 paths)** on on
 - **One path disappears.** Trace the two HBA cables to different switches, then check the shelf’s links to both switches.
 - **Before claiming redundancy**, test on a copy of the save. Disable A1, check that the first group still contributes 128 TB, restore A1 and repeat for B1. Repeat for the second group. A surviving switch needs to carry 128 Gbit/s of demand, including 64 Gbit/s from each shelf. This failover result has not been verified.
 - **A whole shelf goes offline.** Each affected server loses access to the 8 TB assigned from that shelf. N+2 protects disks within a shelf. Splitting allocations across shelves does not create a replica.
+
+## Earlier compact designs
+
+<details>
+<summary>Alternative diagrams for 32 TB per server</summary>
+
+These layouts assume both 16 Gbit/s ports contribute enough bandwidth simultaneously and each shelf can supply 128 TB. They were not verified at full performance. A single surviving 16 Gbit/s port cannot sustain 32 TB under the service card’s bandwidth rule. Use the [16-server layout](#wire-one-group) for the 8 TB per shelf allocations shown above.
+
+### Four servers and one shelf
+
+This covers half the request at the proposed allocation. The unused switch ports are reserved for the next four servers and the second shelf.
+
+![Alternative one-shelf plan with four 32 TB server assignments and eight spare ports on each switch](images/san/alternative-four.png)
+
+### Eight servers and two shelves
+
+This expands the previous plan to 256 TB on paper. It uses both paths for throughput and leaves no bandwidth margin for losing one HBA port.
+
+![Alternative eight-server design with two 128 TB shelves and two switches](images/san/alternative-eight.png)
+
+</details>
