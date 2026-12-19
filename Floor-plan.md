@@ -45,12 +45,11 @@ Label the two physical paths A and B at both ends. For a wiring drawing that rea
 | --- | --- | ---: | ---: |
 | Dense compute | 15 × 3U servers and two 1U switches | 47U | 0U |
 | Larger compute | 6 × 7U servers and two 1U switches | 44U | 3U |
-| Seven-position compute | 1 × 3U (5,000 IOPS) + 6 × 7U (12,000 IOPS) + two assumed 1U switches | 47U | 0U |
 | Patched compute | 12 × 3U servers, two 1U switches and two 2U panels | 42U | 5U |
 | Storage only | 15 × 3U shelves and two 1U SAN switches | 47U | 0U |
 | Mixed storage and compute | 8 × 3U servers, two 3U shelves and two 1U SAN switches | 32U | 15U |
 
-Two extra 1U Ethernet switches bring the mixed rack to 34U. The seven-position compute rack delivers 77,000 IOPS; count its position 1 from the top, then positions 2–7 downward. See the [Customer 13 allocation](customers/13-union-busters.md#compute-plan) for a worked rolling-position plan. Count the switch ports separately. A full 15-shelf rack using one cable from each shelf to each 16-port switch leaves only one free port per switch. That is a poor starting point for a large full-performance request.
+Two extra 1U Ethernet switches bring the mixed rack to 34U. Count the switch ports separately. A full 15-shelf rack using one cable from each shelf to each 16-port switch leaves only one free port per switch. That is a poor starting point for a large full-performance request.
 
 ## When space is still cheap
 

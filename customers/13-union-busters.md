@@ -10,17 +10,15 @@ The two visible service cards are for 256 TB storage each, on App 0 (SystemX) an
 
 ## Compute plan
 
-Seven positions per compute rack, top-down: position 1 is 3U/5,000 IOPS; positions 2–7 are 7U/12,000 IOPS.
+| App | Required IOPS | At 5,000 IOPS each | At 12,000 IOPS each |
+| --- | ---: | ---: | ---: |
+| 0 · SystemX (yellow) | 100,000 | 20 | 9 |
+| 1 · RISC (blue) | 100,000 | 20 | 9 |
+| 2 · Mainframe (purple) | 250,000 | 50 | 21 |
+| 3 · GPU (green) | 100,000 | 20 | 9 |
+| **Total** | **550,000** | **110** | **48** |
 
-| App | Required IOPS | Starting position | Allocation (top-down) | 3U | 7U | Servers | Planned IOPS | Next free |
-| --- | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: |
-| 0 · SystemX | 100,000 | 7 | Current 7; next 1–7; next 1–2 | 2 | 8 | 10 | 106,000 | 3 |
-| 1 · RISC | 100,000 | 3 | Current 3–7; next 1–4 | 1 | 8 | 9 | 101,000 | 5 |
-| 2 · Mainframe | 250,000 | 5 | Current 5–7; next 1–7; next 1–7; next 1–6 | 3 | 20 | 23 | 255,000 | 7 |
-| 3 · GPU | 100,000 | 4 | Current 4–7; next 1–5 | 1 | 8 | 9 | 101,000 | 6 |
-| **Total** | **550,000** | | | **7** | **44** | **51** | **563,000** | |
-
-Next planned positions for Customer 14: SystemX **3**, RISC **5**, Mainframe **7**, GPU **6**. These assume the complete standalone compute plan was installed. SAN server IOPS can offset compute demand; measure before committing changes to the rolling positions.
+These are alternative sizing examples, not a prescribed rack layout. Choose compatible equipment, round up separately for each app, and verify the actual IOPS before counting spare capacity. If storage servers contribute to the app's compute output, measure that contribution before buying additional servers. Allow additional capacity if full performance must be maintained after a server failure.
 
 ## Suggested routes
 
@@ -33,7 +31,7 @@ Next planned positions for Customer 14: SystemX **3**, RISC **5**, Mainframe **7
 | 0 · SAN Ethernet | 1134 | `10.13.11.0/24` | `10.13.11.1` | 268 | `59.107.12.0/27` | `59.107.12.1` |
 | 1 · SAN Ethernet | 1135 | `10.13.21.0/24` | `10.13.21.1` | 587 | `172.16.13.0/27` | `172.16.13.1` |
 
-Server mask: **255.255.255.0**, first host .11. Compute IP ranges: .11–.20 (SystemX), .11–.19 (RISC), .11–.33 (Mainframe), .11–.19 (GPU). For a single SAN rack, use .11–.18 on its corresponding SAN Ethernet subnet. Check the wall values (the screenshot text is small), avoid overlap, and validate the second source on one server before moving a batch. All observed wall masks are /27 except Mainframe /26.
+Server mask: **255.255.255.0**, first host .11. For a single SAN rack, use .11–.18 on its corresponding SAN Ethernet subnet. Check the wall values (the screenshot text is small), avoid overlap, and validate the second source on one server before moving a batch. All observed wall masks are /27 except Mainframe /26.
 
 ## App 0 and App 1 storage
 

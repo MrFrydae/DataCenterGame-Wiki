@@ -8,17 +8,15 @@
 
 ## Compute plan
 
-Seven positions per rack, top-down: slot 1 is 3U/5,000 IOPS; slots 2–7 are 7U/12,000 IOPS. Start positions are the player's reported cursors, overriding the earlier Customer 14 projected cursors.
+| App | Required IOPS | At 5,000 IOPS each | At 12,000 IOPS each |
+| --- | ---: | ---: | ---: |
+| 0 · SystemX (yellow) | 300,000 | 60 | 25 |
+| 1 · RISC (blue) | 140,000 | 28 | 12 |
+| 2 · Mainframe (purple) | 140,000 | 28 | 12 |
+| 3 · GPU (green) | 140,000 | 28 | 12 |
+| **Total** | **720,000** | **144** | **61** |
 
-| App | Required IOPS | Start | Allocation (top-down, successive racks separated by /) | 3U | 7U | Servers | Planned IOPS | Next free |
-| --- | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: |
-| 0 · SystemX (yellow) | 300,000 | 7 | 7 / 1–7 / 1–7 / 1–7 / 1–6 | 4 | 24 | 28 | 308,000 | 7 |
-| 1 · RISC (blue) | 140,000 | 4 | 4–7 / 1–7 / 1–2 | 2 | 11 | 13 | 142,000 | 3 |
-| 2 · Mainframe (purple) | 140,000 | 5 | 5–7 / 1–7 / 1–3 | 2 | 11 | 13 | 142,000 | 4 |
-| 3 · GPU (green) | 140,000 | 3 | 3–7 / 1–7 / 1 | 2 | 11 | 13 | 142,000 | 2 |
-| **Total** | **720,000** | | | **10** | **57** | **67** | **734,000** | |
-
-**Next planned positions for Customer 16:** SystemX **7**, RISC **3**, Mainframe **4**, GPU **2**. These are projections, not confirmed installation positions. Standalone compute capacity has 14,000 IOPS surplus, not a compute failover guarantee.
+These are alternative sizing examples, not a prescribed rack layout. Choose compatible equipment, round up separately for each app, and verify the actual IOPS before counting spare capacity. Allow additional capacity if full performance must be maintained after a server failure.
 
 ## Suggested routes
 
@@ -29,7 +27,7 @@ Seven positions per rack, top-down: slot 1 is 3U/5,000 IOPS; slots 2–7 are 7U/
 | 2 · Mainframe | 1152 | `10.15.30.0/24` | `10.15.30.1` | 753 | `25.5.12.0/27` | `25.5.12.1` |
 | 3 · GPU | 1153 | `10.15.40.0/24` | `10.15.40.1` | 731 | `192.20.15.0/27` | `192.20.15.1` |
 
-Server mask: **255.255.255.0**. Suggested host octets: SystemX .11–.38; RISC, Mainframe and GPU .11–.23. Wall masks: SystemX /25 (255.255.255.128); other apps /27 (255.255.255.224). Check wall values in your save.
+Server mask: **255.255.255.0**. Start host addresses at .11. Wall masks: SystemX /25 (255.255.255.128); other apps /27 (255.255.255.224). Check wall values in your save.
 
 ## App 3 dedicated subnet
 

@@ -10,17 +10,15 @@ Three service cards were open at capture: App 0 needs TCP 443 Internet access an
 
 ## Compute plan
 
-Use the player's seven-position rack pattern: position 1 (top) is a 3U 5,000 IOPS server; positions 2–7 are 7U 12,000 IOPS servers. “Next rack” is the next rack of the corresponding server family, not a physical rack ID.
+| App | Required IOPS | At 5,000 IOPS each | At 12,000 IOPS each |
+| --- | ---: | ---: | ---: |
+| 0 · SystemX (yellow) | 100,000 | 20 | 9 |
+| 1 · RISC (blue) | 200,000 | 40 | 17 |
+| 2 · Mainframe (purple) | 80,000 | 16 | 7 |
+| 3 · GPU (green) | 100,000 | 20 | 9 |
+| **Total** | **480,000** | **96** | **42** |
 
-| App | Required IOPS | Starting position | Allocation (top-down) | 3U | 7U | Servers | Planned IOPS | Next free |
-| --- | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: |
-| 0 · SystemX | 100,000 | 1 | Current 1–7; next 1–3 | 2 | 8 | 10 | 106,000 | 4 |
-| 1 · RISC | 200,000 | 3 | Current 3–7; next 1–7; next 1–6 | 2 | 16 | 18 | 202,000 | 7 |
-| 2 · Mainframe | 80,000 | 4 | Current 4–7; next 1–4 | 1 | 7 | 8 | 89,000 | 5 |
-| 3 · GPU | 100,000 | 1 | Current 1–7; next 1–3 | 2 | 8 | 10 | 106,000 | 4 |
-| **Total** | **480,000** | | | **7** | **39** | **46** | **503,000** | |
-
-These were the suggested allocations from the supplied starting positions, not an inventory of what was actually installed. The player's later stated starting positions for Customer 13 supersede the planned next-free slots. Reduce standalone compute allocations only after measuring actual IOPS contributed by SAN servers.
+These are alternative sizing examples, not a prescribed rack layout. Choose compatible equipment, round up separately for each app, and verify the actual IOPS before counting spare capacity. If storage servers contribute to the app's compute output, measure that contribution before buying additional servers. Allow additional capacity if full performance must be maintained after a server failure.
 
 ## Suggested routes
 
