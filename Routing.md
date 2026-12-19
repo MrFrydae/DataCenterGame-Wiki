@@ -27,7 +27,7 @@ For customer number **C** and zero-based app number **A**, use source VLAN `1000
 
 For an ordinary **app route**, select the customer app VLAN. If the form asks for the customer gateway, use the gateway on that app’s wall. For **Firewall IP**, keep the customer VLAN but set the route’s **target IP to the reachable firewall address**. The example wall gateway is listed for identification. It is not the firewall address.
 
-## All 34 primary app routes
+## All 42 primary app routes
 
 Click the customer number to open its build plan. The first three network columns after App describe the proposed source and observed wall VLAN. Check the destination on your own wall.
 
@@ -67,12 +67,20 @@ Click the customer number to open its build plan. The first three network column
 | [14](customers/14-existential-crisis-cloud.md) | 1 | 1141 | `10.14.20.0/24` | 976 | `48.13.13.0/27` | `48.13.13.1` | App route |
 | [14](customers/14-existential-crisis-cloud.md) | 2 | 1142 | `10.14.30.0/24` | 593 | `69.2.14.0/27` | `69.2.14.1` | App route |
 | [14](customers/14-existential-crisis-cloud.md) | 3 | 1143 | `10.14.40.0/24` | 474 | `172.30.8.0/26` | `172.30.8.1` | App route |
+| [15](customers/15-ludus.md) | 0 | 1150 | `10.15.10.0/24` | 698 | `59.107.6.0/25` | `59.107.6.1` | App route |
+| [15](customers/15-ludus.md) | 1 | 1151 | `10.15.20.0/24` | 159 | `10.2.15.0/27` | `10.2.15.1` | App route |
+| [15](customers/15-ludus.md) | 2 | 1152 | `10.15.30.0/24` | 753 | `25.5.12.0/27` | `25.5.12.1` | App route |
+| [15](customers/15-ludus.md) | 3 | 1153 | `10.15.40.0/24` | 731 | `192.20.15.0/27` | `192.20.15.1` | App route |
+| [16](customers/16-healthcare-denial.md) | 0 | 1160 | `10.16.10.0/24` | 612 | `172.16.9.0/26` | `172.16.9.1` | App route |
+| [16](customers/16-healthcare-denial.md) | 1 | 1161 | `10.16.20.0/24` | 281 | `168.10.7.0/25` | `168.10.7.1` | App route |
+| [16](customers/16-healthcare-denial.md) | 2 | 1162 | `10.16.30.0/24` | 913 | `172.30.11.0/26` | `172.30.11.1` | Firewall IP |
+| [16](customers/16-healthcare-denial.md) | 3 | 1163 | `10.16.40.0/24` | 342 | `48.13.11.0/26` | `48.13.11.1` | App route |
 
 For Flat Earth Servers, create VLAN **1111** as the new dedicated App 1 subnet. Route it to **677**. Keep 60,000 IOPS on the subnet credited by the request.
 
 ### Fourth subnet for Flat Earth Servers
 
-For the [two storage racks](customers/11-flat-earth-servers.md#rack-diagrams), add a second App 1 source on VLAN **1113**, subnet `10.11.21.0/24`, gateway `10.11.21.1`. Target VLAN **677**, wall network `69.2.12.0/27`, wall gateway `69.2.12.1`. Test [one storage server](customers/11-flat-earth-servers.md#san-storage) before moving both groups. This optional route is separate from the 34 primary routes above.
+For the [two storage racks](customers/11-flat-earth-servers.md#rack-diagrams), add a second App 1 source on VLAN **1113**, subnet `10.11.21.0/24`, gateway `10.11.21.1`. Target VLAN **677**, wall network `69.2.12.0/27`, wall gateway `69.2.12.1`. Test [one storage server](customers/11-flat-earth-servers.md#san-storage) before moving both groups. This optional route is separate from the 42 primary routes above.
 
 ## Additional SAN Ethernet subnets for Customers 12–14
 
