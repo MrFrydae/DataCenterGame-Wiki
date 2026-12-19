@@ -2,7 +2,7 @@
 
 [Customer index](README.md) · [Routes](Routing.md) · [Storage](Storage.md)
 
-Each of the fifteen cards below showed a **10,000 reward**. Each unfinished request reduces that customer’s income by **25%**. Madeep showed a 50% penalty while both requests were open. A customer with an otherwise healthy wall can still be losing income.
+Each of the seventeen cards below showed a **10,000 reward**. Each unfinished request reduces that customer’s income by **25%**. Madeep showed a 50% penalty while both requests were open. A customer with an otherwise healthy wall can still be losing income.
 
 ## Completed examples
 
@@ -14,10 +14,11 @@ Each of the fifteen cards below showed a **10,000 reward**. Each unfinished requ
 | [Counterfeit Goods Distribution](customers/09-counterfeit-goods-distribution.md) | 1 | Dedicated subnet, 40,000 IOPS | Route OK, 89,000 / 40,000 |
 | [Madeep](customers/10-madeep.md) | 2 | Internet access over TCP 443 | Route, rule and reachability OK |
 | [Madeep](customers/10-madeep.md) | 1 | 256 TB at full performance | 256 TB / 256 TB, 16 servers |
+| [Ludus](customers/15-ludus.md#app-3-dedicated-subnet) | 3 | Dedicated subnet, 70,000 IOPS | Route OK, 142,000 / 70,000 |
 
 ## Open requests
 
-The latest captures showed Flat Earth Servers with two open App 1 requests (50% penalty), Wealth Track with three open requests (75%), Union Busters with two storage requests (50%), and Existential Crisis Cloud with two storage requests (50%).
+The latest captures showed Flat Earth Servers with two open App 1 requests (50% penalty), Wealth Track with three open requests (75%), Union Busters with two storage requests (50%), Existential Crisis Cloud with two storage requests (50%), and Healthcare Denial with one Internet request (25%).
 
 | Customer · request | Goal | At capture |
 | --- | --- | --- |
@@ -30,6 +31,7 @@ The latest captures showed Flat Earth Servers with two open App 1 requests (50% 
 | [13 · App 1 SAN](customers/13-union-busters.md#app-0-and-app-1-storage) | 256 TB at full performance | 0 GB |
 | [14 · App 0 SAN](customers/14-existential-crisis-cloud.md#app-0-and-app-1-storage) | 256 TB at full performance | 0 GB, 0 assigned servers |
 | [14 · App 1 SAN](customers/14-existential-crisis-cloud.md#app-0-and-app-1-storage) | 256 TB at full performance | 0 GB, 0 assigned servers |
+| [16 · App 2 Internet](customers/16-healthcare-denial.md#app-2-internet-request) | TCP 443 | Route and Internet reachability OK; allow rule pending |
 
 ## Dedicated subnet
 
