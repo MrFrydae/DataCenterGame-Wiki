@@ -20,7 +20,7 @@ Seven positions per rack, top-down: slot 1 is 3U/5,000 IOPS; slots 2–7 are 7U/
 | 3 · GPU (green) | 270,000 | 6 | 6–7 / 1–7 / 1–7 / 1–7 / 1–2 | 4 | 21 | 25 | 272,000 | 3 |
 | **Total** | **630,000** | | | **9** | **51** | **60** | **657,000** | |
 
-**Next planned positions for Customer 15:** SystemX **4**, RISC **7**, Mainframe **5**, GPU **3**. This is a standalone compute plan with 27,000 IOPS surplus, not a compute failover guarantee. If the SAN servers contribute to the app's IOPS, measure their contribution before reducing compute allocations or changing rolling positions.
+**Next planned positions for Customer 15:** SystemX **4**, RISC **7**, Mainframe **5**, GPU **3**. The player subsequently reported actual Customer 15 starting positions of **7 / 4 / 5 / 3**; use those in the [Ludus plan](15-ludus.md). This is a standalone compute plan with 27,000 IOPS surplus, not a compute failover guarantee. If the SAN servers contribute to the app's IOPS, measure their contribution before reducing compute allocations or changing rolling positions.
 
 ## Suggested routes
 
