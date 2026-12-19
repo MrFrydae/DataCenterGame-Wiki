@@ -8,15 +8,15 @@
 
 ## Compute requirements
 
-| App | Required IOPS |
-| --- | ---: |
-| 0 · SystemX (yellow) | 160,000 |
-| 1 · RISC (blue) | 320,000 |
-| 2 · Mainframe (purple) | 160,000 |
-| 3 · GPU (green) | 160,000 |
-| **Total** | **800,000** |
+| App | Required IOPS | At 5,000 IOPS each | At 12,000 IOPS each |
+| --- | ---: | ---: | ---: |
+| 0 · SystemX (yellow) | 160,000 | 32 | 14 |
+| 1 · RISC (blue) | 320,000 | 64 | 27 |
+| 2 · Mainframe (purple) | 160,000 | 32 | 14 |
+| 3 · GPU (green) | 160,000 | 32 | 14 |
+| **Total** | **800,000** | **160** | **69** |
 
-The customer wall showed zero servers and zero current speed at capture. Actual starting rack cursors and the compute allocation have not been supplied; Customer 15's projected next positions are 7 / 3 / 4 / 2, but should be confirmed before using them.
+These are alternative sizing examples, not a prescribed rack layout. Choose compatible equipment, round up separately for each app, and verify the actual IOPS before counting spare capacity. Allow additional capacity if full performance must be maintained after a server failure. The initial customer wall showed zero servers and zero current speed.
 
 ## Suggested routes
 
