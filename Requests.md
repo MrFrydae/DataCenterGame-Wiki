@@ -2,7 +2,7 @@
 
 [Customer index](README.md) · [Routes](Routing.md) · [Storage](Storage.md)
 
-Each of the eight cards below showed a **10,000 reward**. Each unfinished request reduces that customer’s income by **25%**. Madeep showed a 50% penalty while both requests were open. A customer with an otherwise healthy wall can still be losing income.
+Each of the thirteen cards below showed a **10,000 reward**. Each unfinished request reduces that customer’s income by **25%**. Madeep showed a 50% penalty while both requests were open. A customer with an otherwise healthy wall can still be losing income.
 
 ## Completed examples
 
@@ -17,12 +17,17 @@ Each of the eight cards below showed a **10,000 reward**. Each unfinished reques
 
 ## Open requests
 
-Both [Flat Earth Servers](customers/11-flat-earth-servers.md) requests target **App 1**. The captured screen shows a combined 50% income penalty.
+The latest captures showed Flat Earth Servers with two open App 1 requests (50% penalty), Wealth Track with three open requests (75%), and Union Busters with two storage requests (50%).
 
-| Request | Goal | At capture |
+| Customer · request | Goal | At capture |
 | --- | --- | --- |
-| [Dedicated subnet](customers/11-flat-earth-servers.md#dedicated-subnet) | Route to App 1 and deliver 60,000 IOPS on the new subnet | Route pending, 0 IOPS |
-| [SAN storage](customers/11-flat-earth-servers.md#san-storage) | 256 TB at full performance | 0 GB, 0 assigned servers |
+| [11 · Dedicated subnet](customers/11-flat-earth-servers.md#dedicated-subnet) | Route to App 1 and deliver 60,000 IOPS on the new subnet | Route pending, 0 IOPS |
+| [11 · SAN storage](customers/11-flat-earth-servers.md#san-storage) | 256 TB at full performance | 0 GB, 0 assigned servers |
+| [12 · App 0 Internet](customers/12-wealthtrack.md#app-0-internet-request) | TCP 443 | Reachability OK; route and rule pending |
+| [12 · App 0 SAN](customers/12-wealthtrack.md#storage-requests) | 256 TB at full performance | 0 GB |
+| [12 · App 1 SAN](customers/12-wealthtrack.md#storage-requests) | 400 TB at full performance | 0 GB |
+| [13 · App 0 SAN](customers/13-union-busters.md#app-0-and-app-1-storage) | 256 TB at full performance | 0 GB |
+| [13 · App 1 SAN](customers/13-union-busters.md#app-0-and-app-1-storage) | 256 TB at full performance | 0 GB |
 
 ## Dedicated subnet
 
@@ -39,18 +44,18 @@ The request threshold is part of the app’s workload. UFO can run its entire 10
 
 ## Internet access
 
-Prepare a reachable firewall and a working cable to the Internet device. The two requests use different apps, so a successful FakeNews rule alone does not establish Madeep connectivity.
+Prepare a reachable firewall and a working cable to the Internet device. These requests use different apps, so a successful FakeNews rule alone does not establish Madeep connectivity.
 
-| Field | FakeNews Daily | Madeep |
-| --- | --- | --- |
-| App | 0 | 2 |
-| Example source | 10.5.10.0/24 | 10.10.30.0/24 |
-| Example target VLAN | 487 | 891 |
-| Route target IP | Firewall address | Firewall address |
-| Rule destination | Any | Any |
-| Protocol and destination port | TCP 443 | TCP 443 |
-| Bi-directional | No | No |
-| Action | Allow | Allow |
+| Field | FakeNews Daily | Madeep | Wealth Track |
+| --- | --- | --- | --- |
+| App | 0 | 2 | 0 |
+| Example source | 10.5.10.0/24 | 10.10.30.0/24 | 10.12.10.0/24 |
+| Example target VLAN | 487 | 891 | 628 |
+| Route target IP | Firewall address | Firewall address | Firewall address |
+| Rule destination | Any | Any | Any |
+| Protocol and destination port | TCP 443 | TCP 443 | TCP 443 |
+| Bi-directional | No | No | No |
+| Action | Allow | Allow | Allow |
 
 1. Create the router subnet. Set the target VLAN to the wall app and the target IP toward the firewall.
 2. Put the firewall in the traffic path between the new subnet and the customer network. Connect its output to the Internet device.
@@ -70,3 +75,5 @@ FakeNews Daily once had a green route and rule but failed reachability. Madeep h
 Reserve HBA-compatible servers for Madeep App 1. Install the cards, wire the storage switches, populate the shelves and assign capacity from each shelf’s server list. Buying 256 TB alone will not advance the counter.
 
 The completed setup used 16 servers with 16 TB each. Use the [SAN build guide](Storage.md) to stage 128 TB at a time. If assigned space exceeds the full-performance counter, inspect per-server bandwidth, paths and customer assignment before adding drives.
+
+For the newer customers, use the [maximum-density 256 TB rack](Storage.md#maximum-density-256-tb-san-rack) as the unit of expansion. Wealth Track's 400 TB RISC request needs one full 256 TB rack and 144 TB assigned on the second; Union Busters uses one 256 TB rack per requested app. These are calculated two-path designs, not validated completion records.

@@ -6,7 +6,7 @@
 
 The design below uses two identical groups of eight servers. Each group needs 128 TB. Keep the existing compute servers if they have HBA slots. Long SAN cables can connect them to a separate storage rack. For a compact build, place the switches and shelves between the two banks of servers.
 
-[Shelf settings](#shelf-settings) · [Wiring overview](#wire-one-group) · [Rack diagrams](#rack-diagrams) · [Allocation screens](#allocation-screens) · [Failover test](#performance-and-failure-tests)
+[Shelf settings](#shelf-settings) · [Wiring overview](#wire-one-group) · [Rack diagrams](#rack-diagrams) · [Allocation screens](#allocation-screens) · [Failover test](#performance-and-failure-tests) · [Maximum-density 256 TB rack](#maximum-density-256-tb-san-rack)
 
 ## SAN limits from the in-game tutorial
 
@@ -216,3 +216,57 @@ This expands the previous plan to 256 TB on paper. It uses both paths for throug
 ![Alternative eight-server design with two 128 TB shelves and two switches](images/san/alternative-eight.png)
 
 </details>
+
+## Maximum-density 256 TB SAN rack
+
+The current player design uses eight servers with dual-port 16 Gbit/s HBAs, two independent 16-port SAN switches, two 16-bay shelves, and two top-of-rack Ethernet switches. **256 TB at full performance is the theoretical rack maximum with both SAN paths active.** It is not a single-fabric full-performance design. The earlier 128 TB rack assigns 16 TB per server to leave enough HBA bandwidth on one surviving path.
+
+### SAN wiring diagram
+
+![Port map showing eight servers with left and right HBA links, two switches and both shelves with all eight ports connected](images/san/max-density/wiring.svg)
+
+[Open the full-size wiring diagram](images/san/max-density/wiring.svg). The labels show each remote switch/port ID, not a physical cable joining the switches. Connect as follows:
+
+| Endpoint | Fabric A | Fabric B |
+| --- | --- | --- |
+| Upper shelf | P1, P2, P3, P4 → A01–A04 | P5, P6, P7, P8 → B01–B04 |
+| Lower shelf | P1, P2, P3, P4 → A05–A08 | P5, P6, P7, P8 → B05–B08 |
+| Servers 1–8, top-down | Left HBA → A09–A16 | Right HBA → B09–B16 |
+
+32 SAN fibers total: 16 shelf cables and 16 HBA cables. Keep the two SAN switches independent. Each switch has all 16 ports used (eight to shelves, eight to servers). Each shelf uses four links to each fabric; the 32 Gbit/s shelf links leave sufficient nominal shelf-side bandwidth for the 128 TB allocation. Each server's two HBA paths sum to 32 Gbit/s. The game may reduce credited storage if path scheduling differs, so test the full-performance counter.
+
+### Capacity and allocation
+
+![Drive protection math and per-server allocation for the fully populated two-shelf rack](images/san/max-density/capacity.svg)
+
+[Open the full-size capacity diagram](images/san/max-density/capacity.svg).
+
+| Per shelf | Capacity |
+| --- | ---: |
+| 16 × 3.84 TB raw | 61.44 TB |
+| N+2 parity reserve | 7.68 TB |
+| Usable after parity | 53.76 TB |
+| Effective (2.5× reduction) | 134.4 TB |
+| Assigned (8 servers × 16 TB) | 128 TB |
+| Unassigned effective | 6.4 TB |
+
+**Every server gets 16 TB from Shelf 1 plus 16 TB from Shelf 2 = 32 TB.** This is a 256 TB assigned rack with 268.8 TB effective capacity and 12.8 TB effective headroom. Both shelves must participate. Do not assign 32 TB per server per shelf; that would demand 64 TB per HBA. With a single 16 Gbit/s HBA port left, a 32 TB assignment is no longer within the full-performance bandwidth budget. Do not expect a 128 TB request counter automatically while the 32 TB assignments remain.
+
+Using 9 × 7.68 TB disks per shelf also calculates to 134.4 TB effective, but 16 × 3.84 TB is cheaper at the documented shop prices ($72,000 vs $99,000 per shelf). Protection covers two disk failures, not losing a whole shelf or fabric.
+
+### Separate Ethernet wiring
+
+![Both top-of-rack Ethernet switches with ports 1–8 for servers, 9–14 reserved, port 15 yellow and port 16 red for cross-uplinks](images/san/max-density/lan.svg)
+
+[Open the Ethernet diagram](images/san/max-density/lan.svg). The left switch is primary (P), the right secondary (S). Cable the same eight server Ethernet NIC pairs to P1–P8 and S1–S8. Cross-fabric uplinks from both switches: P15 and S15 are yellow to the left/primary aggregation; P16 and S16 are red to the right/secondary aggregation. These are Ethernet ports, not SAN HBA ports. Keep the two physical storage networks independent; assign the SAN servers' Ethernet interfaces to the correct customer app subnet. Validate the Ethernet topology against the chosen aggregation switch configuration; the port IDs here are a proposed convention.
+
+### Customer deployments
+
+| Request | Full 256 TB rack(s) | Partial rack | Total |
+| --- | ---: | ---: | ---: |
+| [12 · Wealth Track SystemX](customers/12-wealthtrack.md#storage-requests) | 1 | 0 | 256 TB |
+| [12 · Wealth Track RISC](customers/12-wealthtrack.md#storage-requests) | 1 | 144 TB | 400 TB |
+| [13 · Union Busters SystemX](customers/13-union-busters.md#app-0-and-app-1-storage) | 1 | 0 | 256 TB |
+| [13 · Union Busters RISC](customers/13-union-busters.md#app-0-and-app-1-storage) | 1 | 0 | 256 TB |
+
+For 144 TB in a partially used second rack: put 32 TB on four servers and 16 TB on a fifth; split each allocation equally across the two shelves. Leave the remaining three servers unassigned. A complete 400 TB request therefore uses 13 servers with assigned storage. Check app membership, path utilization and the full-performance counter after every assignment. If full performance on loss of one fabric matters, use the conservative 16 TB/server rack design instead.

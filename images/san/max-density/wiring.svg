@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="2020" viewBox="0 0 1400 2020" role="img"><title>Maximum-density SAN rack wiring, 256 TB</title><rect width="1400" height="2020" fill="#0b1622"/>
+<text x="54" y="43" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="#24dfc5" text-anchor="start" dominant-baseline="middle">SAN  /  MAXIMUM DENSITY</text>
+<text x="54" y="100" font-family="DejaVu Sans, sans-serif" font-size="50" font-weight="700" fill="#f0f6fc" text-anchor="start" dominant-baseline="middle">256 TB per rack</text>
+<text x="54" y="151" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">Eight dual-port HBA servers · two independent 16-port switches · 32 SAN fibers</text>
+<path d="M 54 181 H 1346" fill="none" stroke="#3d5365" stroke-width="2" stroke-linecap="round"/>
+<text x="62" y="213" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="start" dominant-baseline="middle">FABRIC A / LEFT</text>
+<text x="1338" y="213" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="end" dominant-baseline="middle">FABRIC B / RIGHT</text>
+<text x="700" y="213" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="#a5b8c8" text-anchor="middle" dominant-baseline="middle">RACK FRONT · TOP TO BOTTOM</text>
+<rect x="336" y="238" width="728" height="1686" rx="15" fill="#263649" stroke="#3d5365" stroke-width="1.5"/>
+<rect x="351" y="256" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="256" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="292" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="292" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="328" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="328" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="364" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="364" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="400" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="400" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="436" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="436" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="472" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="472" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="508" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="508" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="544" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="544" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="580" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="580" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="616" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="616" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="652" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="652" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="688" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="688" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="724" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="724" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="760" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="760" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="796" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="796" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="832" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="832" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="868" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="868" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="904" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="904" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="940" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="940" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="976" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="976" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1012" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1012" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1048" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1048" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1084" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1084" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1120" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1120" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1156" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1156" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1192" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1192" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1228" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1228" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1264" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1264" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1300" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1300" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1336" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1336" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1372" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1372" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1408" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1408" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1444" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1444" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1480" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1480" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1516" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1516" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1552" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1552" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1588" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1588" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1624" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1624" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1660" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1660" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1696" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1696" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1732" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1732" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1768" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1768" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1804" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1804" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1840" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1840" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="351" y="1876" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="1038" y="1876" width="13" height="14" rx="2" fill="#0b1622"/>
+<rect x="374" y="249" width="652" height="85" rx="6" fill="#1c2c49" stroke="#3d5365" stroke-width="1.5"/>
+<rect x="390" y="273" width="79" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="429.5" y="291.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A</text>
+<rect x="930" y="273" width="79" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="969.5" y="291.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B</text>
+<circle cx="490" cy="291" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="490" cy="291" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M477 278 L503 304 M503 278 L477 304" stroke="#536c89" stroke-width="1.5"/>
+<circle cx="535" cy="291" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="535" cy="291" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M522 278 L548 304 M548 278 L522 304" stroke="#536c89" stroke-width="1.5"/>
+<text x="580" y="277" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f0f6fc" text-anchor="start" dominant-baseline="middle">SERVER 01</text>
+<text x="580" y="308" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">32 TB  ·  16 + 16</text>
+<rect x="62" y="273" width="206" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="291.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 09</text>
+<path d="M 268 291 H 390" fill="none" stroke="#24dfc5" stroke-width="4" stroke-linecap="round"/>
+<rect x="1132" y="273" width="206" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="291.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 09</text>
+<path d="M 1009 291 H 1132" fill="none" stroke="#c0a0ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="374" y="346" width="652" height="85" rx="6" fill="#1c2c49" stroke="#3d5365" stroke-width="1.5"/>
+<rect x="390" y="370" width="79" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="429.5" y="388.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A</text>
+<rect x="930" y="370" width="79" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="969.5" y="388.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B</text>
+<circle cx="490" cy="388" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="490" cy="388" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M477 375 L503 401 M503 375 L477 401" stroke="#536c89" stroke-width="1.5"/>
+<circle cx="535" cy="388" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="535" cy="388" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M522 375 L548 401 M548 375 L522 401" stroke="#536c89" stroke-width="1.5"/>
+<text x="580" y="374" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f0f6fc" text-anchor="start" dominant-baseline="middle">SERVER 02</text>
+<text x="580" y="405" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">32 TB  ·  16 + 16</text>
+<rect x="62" y="370" width="206" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="388.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 10</text>
+<path d="M 268 388 H 390" fill="none" stroke="#24dfc5" stroke-width="4" stroke-linecap="round"/>
+<rect x="1132" y="370" width="206" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="388.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 10</text>
+<path d="M 1009 388 H 1132" fill="none" stroke="#c0a0ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="374" y="443" width="652" height="85" rx="6" fill="#1c2c49" stroke="#3d5365" stroke-width="1.5"/>
+<rect x="390" y="467" width="79" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="429.5" y="485.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A</text>
+<rect x="930" y="467" width="79" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="969.5" y="485.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B</text>
+<circle cx="490" cy="485" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="490" cy="485" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M477 472 L503 498 M503 472 L477 498" stroke="#536c89" stroke-width="1.5"/>
+<circle cx="535" cy="485" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="535" cy="485" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M522 472 L548 498 M548 472 L522 498" stroke="#536c89" stroke-width="1.5"/>
+<text x="580" y="471" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f0f6fc" text-anchor="start" dominant-baseline="middle">SERVER 03</text>
+<text x="580" y="502" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">32 TB  ·  16 + 16</text>
+<rect x="62" y="467" width="206" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="485.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 11</text>
+<path d="M 268 485 H 390" fill="none" stroke="#24dfc5" stroke-width="4" stroke-linecap="round"/>
+<rect x="1132" y="467" width="206" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="485.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 11</text>
+<path d="M 1009 485 H 1132" fill="none" stroke="#c0a0ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="374" y="540" width="652" height="85" rx="6" fill="#1c2c49" stroke="#3d5365" stroke-width="1.5"/>
+<rect x="390" y="564" width="79" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="429.5" y="582.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A</text>
+<rect x="930" y="564" width="79" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="969.5" y="582.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B</text>
+<circle cx="490" cy="582" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="490" cy="582" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M477 569 L503 595 M503 569 L477 595" stroke="#536c89" stroke-width="1.5"/>
+<circle cx="535" cy="582" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="535" cy="582" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M522 569 L548 595 M548 569 L522 595" stroke="#536c89" stroke-width="1.5"/>
+<text x="580" y="568" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f0f6fc" text-anchor="start" dominant-baseline="middle">SERVER 04</text>
+<text x="580" y="599" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">32 TB  ·  16 + 16</text>
+<rect x="62" y="564" width="206" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="582.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 12</text>
+<path d="M 268 582 H 390" fill="none" stroke="#24dfc5" stroke-width="4" stroke-linecap="round"/>
+<rect x="1132" y="564" width="206" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="582.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 12</text>
+<path d="M 1009 582 H 1132" fill="none" stroke="#c0a0ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="374" y="643" width="652" height="124" rx="7" fill="#342941" stroke="#3d5365" stroke-width="1.5"/>
+<text x="395" y="672" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" fill="#24dfc5" text-anchor="start" dominant-baseline="middle">SAN A</text>
+<text x="395" y="710" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">16 / 16</text>
+<text x="395" y="739" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">32 Gbit/s</text>
+<rect x="535" y="660" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="561.0" y="678.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">01</text>
+<rect x="535" y="703" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="561.0" y="721.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">02</text>
+<rect x="594" y="660" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="620.0" y="678.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">03</text>
+<rect x="594" y="703" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="620.0" y="721.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">04</text>
+<rect x="653" y="660" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="679.0" y="678.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">05</text>
+<rect x="653" y="703" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="679.0" y="721.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">06</text>
+<rect x="712" y="660" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="738.0" y="678.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">07</text>
+<rect x="712" y="703" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="738.0" y="721.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">08</text>
+<rect x="771" y="660" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="797.0" y="678.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">09</text>
+<rect x="771" y="703" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="797.0" y="721.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">10</text>
+<rect x="830" y="660" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="856.0" y="678.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">11</text>
+<rect x="830" y="703" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="856.0" y="721.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">12</text>
+<rect x="889" y="660" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="915.0" y="678.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">13</text>
+<rect x="889" y="703" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="915.0" y="721.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">14</text>
+<rect x="948" y="660" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="974.0" y="678.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">15</text>
+<rect x="948" y="703" width="52" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="974.0" y="721.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">16</text>
+<text x="651" y="751" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#a5b8c8" text-anchor="middle" dominant-baseline="middle">SHELVES 01–08</text>
+<text x="888" y="751" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#a5b8c8" text-anchor="middle" dominant-baseline="middle">SERVERS 09–16</text>
+<rect x="374" y="777" width="652" height="232" rx="7" fill="#223447" stroke="#3d5365" stroke-width="1.5"/>
+<text x="700" y="832" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#f0f6fc" text-anchor="middle" dominant-baseline="middle">SHELF 01</text>
+<text x="700" y="874" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#f0f6fc" text-anchor="middle" dominant-baseline="middle">128 TB assigned</text>
+<text x="700" y="907" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#a5b8c8" text-anchor="middle" dominant-baseline="middle">16 TB × 8 servers</text>
+<text x="700" y="939" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#a5b8c8" text-anchor="middle" dominant-baseline="middle">16 × 3.84 TB disks</text>
+<rect x="390" y="795" width="88" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="434.0" y="812.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">P1</text>
+<rect x="921" y="795" width="88" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="965.0" y="812.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">P5</text>
+<rect x="62" y="795" width="206" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="812.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 01</text>
+<path d="M 268 812.5 H 390" fill="none" stroke="#24dfc5" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1132" y="795" width="206" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="812.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 01</text>
+<path d="M 1009 812.5 H 1132" fill="none" stroke="#c0a0ff" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="390" y="846" width="88" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="434.0" y="863.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">P2</text>
+<rect x="921" y="846" width="88" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="965.0" y="863.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">P6</text>
+<rect x="62" y="846" width="206" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="863.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 02</text>
+<path d="M 268 863.5 H 390" fill="none" stroke="#24dfc5" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1132" y="846" width="206" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="863.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 02</text>
+<path d="M 1009 863.5 H 1132" fill="none" stroke="#c0a0ff" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="390" y="897" width="88" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="434.0" y="914.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">P3</text>
+<rect x="921" y="897" width="88" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="965.0" y="914.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">P7</text>
+<rect x="62" y="897" width="206" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="914.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 03</text>
+<path d="M 268 914.5 H 390" fill="none" stroke="#24dfc5" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1132" y="897" width="206" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="914.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 03</text>
+<path d="M 1009 914.5 H 1132" fill="none" stroke="#c0a0ff" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="390" y="948" width="88" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="434.0" y="965.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">P4</text>
+<rect x="921" y="948" width="88" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="965.0" y="965.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">P8</text>
+<rect x="62" y="948" width="206" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="965.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 04</text>
+<path d="M 268 965.5 H 390" fill="none" stroke="#24dfc5" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1132" y="948" width="206" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="965.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 04</text>
+<path d="M 1009 965.5 H 1132" fill="none" stroke="#c0a0ff" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="374" y="1019" width="652" height="232" rx="7" fill="#223447" stroke="#3d5365" stroke-width="1.5"/>
+<text x="700" y="1074" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#f0f6fc" text-anchor="middle" dominant-baseline="middle">SHELF 02</text>
+<text x="700" y="1116" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#f0f6fc" text-anchor="middle" dominant-baseline="middle">128 TB assigned</text>
+<text x="700" y="1149" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#a5b8c8" text-anchor="middle" dominant-baseline="middle">16 TB × 8 servers</text>
+<text x="700" y="1181" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#a5b8c8" text-anchor="middle" dominant-baseline="middle">16 × 3.84 TB disks</text>
+<rect x="390" y="1037" width="88" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="434.0" y="1054.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">P1</text>
+<rect x="921" y="1037" width="88" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="965.0" y="1054.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">P5</text>
+<rect x="62" y="1037" width="206" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="1054.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 05</text>
+<path d="M 268 1054.5 H 390" fill="none" stroke="#24dfc5" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1132" y="1037" width="206" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="1054.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 05</text>
+<path d="M 1009 1054.5 H 1132" fill="none" stroke="#c0a0ff" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="390" y="1088" width="88" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="434.0" y="1105.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">P2</text>
+<rect x="921" y="1088" width="88" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="965.0" y="1105.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">P6</text>
+<rect x="62" y="1088" width="206" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="1105.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 06</text>
+<path d="M 268 1105.5 H 390" fill="none" stroke="#24dfc5" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1132" y="1088" width="206" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="1105.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 06</text>
+<path d="M 1009 1105.5 H 1132" fill="none" stroke="#c0a0ff" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="390" y="1139" width="88" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="434.0" y="1156.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">P3</text>
+<rect x="921" y="1139" width="88" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="965.0" y="1156.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">P7</text>
+<rect x="62" y="1139" width="206" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="1156.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 07</text>
+<path d="M 268 1156.5 H 390" fill="none" stroke="#24dfc5" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1132" y="1139" width="206" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="1156.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 07</text>
+<path d="M 1009 1156.5 H 1132" fill="none" stroke="#c0a0ff" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="390" y="1190" width="88" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="434.0" y="1207.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">P4</text>
+<rect x="921" y="1190" width="88" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="965.0" y="1207.5" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">P8</text>
+<rect x="62" y="1190" width="206" height="35" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="1207.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 08</text>
+<path d="M 268 1207.5 H 390" fill="none" stroke="#24dfc5" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="1132" y="1190" width="206" height="35" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="1207.5" font-family="DejaVu Sans Mono, monospace" font-size="20" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 08</text>
+<path d="M 1009 1207.5 H 1132" fill="none" stroke="#c0a0ff" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="374" y="1261" width="652" height="124" rx="7" fill="#342941" stroke="#3d5365" stroke-width="1.5"/>
+<text x="395" y="1290" font-family="DejaVu Sans Mono, monospace" font-size="25" font-weight="700" fill="#c0a0ff" text-anchor="start" dominant-baseline="middle">SAN B</text>
+<text x="395" y="1328" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">16 / 16</text>
+<text x="395" y="1357" font-family="DejaVu Sans Mono, monospace" font-size="16" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">32 Gbit/s</text>
+<rect x="535" y="1278" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="561.0" y="1296.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">01</text>
+<rect x="535" y="1321" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="561.0" y="1339.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">02</text>
+<rect x="594" y="1278" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="620.0" y="1296.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">03</text>
+<rect x="594" y="1321" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="620.0" y="1339.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">04</text>
+<rect x="653" y="1278" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="679.0" y="1296.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">05</text>
+<rect x="653" y="1321" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="679.0" y="1339.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">06</text>
+<rect x="712" y="1278" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="738.0" y="1296.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">07</text>
+<rect x="712" y="1321" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="738.0" y="1339.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">08</text>
+<rect x="771" y="1278" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="797.0" y="1296.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">09</text>
+<rect x="771" y="1321" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="797.0" y="1339.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">10</text>
+<rect x="830" y="1278" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="856.0" y="1296.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">11</text>
+<rect x="830" y="1321" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="856.0" y="1339.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">12</text>
+<rect x="889" y="1278" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="915.0" y="1296.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">13</text>
+<rect x="889" y="1321" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="915.0" y="1339.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">14</text>
+<rect x="948" y="1278" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="974.0" y="1296.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">15</text>
+<rect x="948" y="1321" width="52" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="974.0" y="1339.0" font-family="DejaVu Sans Mono, monospace" font-size="18" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">16</text>
+<text x="651" y="1369" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#a5b8c8" text-anchor="middle" dominant-baseline="middle">SHELVES 01–08</text>
+<text x="888" y="1369" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" fill="#a5b8c8" text-anchor="middle" dominant-baseline="middle">SERVERS 09–16</text>
+<rect x="374" y="1395" width="652" height="85" rx="6" fill="#1c2c49" stroke="#3d5365" stroke-width="1.5"/>
+<rect x="390" y="1419" width="79" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="429.5" y="1437.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A</text>
+<rect x="930" y="1419" width="79" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="969.5" y="1437.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B</text>
+<circle cx="490" cy="1437" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="490" cy="1437" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M477 1424 L503 1450 M503 1424 L477 1450" stroke="#536c89" stroke-width="1.5"/>
+<circle cx="535" cy="1437" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="535" cy="1437" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M522 1424 L548 1450 M548 1424 L522 1450" stroke="#536c89" stroke-width="1.5"/>
+<text x="580" y="1423" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f0f6fc" text-anchor="start" dominant-baseline="middle">SERVER 05</text>
+<text x="580" y="1454" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">32 TB  ·  16 + 16</text>
+<rect x="62" y="1419" width="206" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="1437.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 13</text>
+<path d="M 268 1437 H 390" fill="none" stroke="#24dfc5" stroke-width="4" stroke-linecap="round"/>
+<rect x="1132" y="1419" width="206" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="1437.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 13</text>
+<path d="M 1009 1437 H 1132" fill="none" stroke="#c0a0ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="374" y="1492" width="652" height="85" rx="6" fill="#1c2c49" stroke="#3d5365" stroke-width="1.5"/>
+<rect x="390" y="1516" width="79" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="429.5" y="1534.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A</text>
+<rect x="930" y="1516" width="79" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="969.5" y="1534.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B</text>
+<circle cx="490" cy="1534" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="490" cy="1534" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M477 1521 L503 1547 M503 1521 L477 1547" stroke="#536c89" stroke-width="1.5"/>
+<circle cx="535" cy="1534" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="535" cy="1534" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M522 1521 L548 1547 M548 1521 L522 1547" stroke="#536c89" stroke-width="1.5"/>
+<text x="580" y="1520" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f0f6fc" text-anchor="start" dominant-baseline="middle">SERVER 06</text>
+<text x="580" y="1551" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">32 TB  ·  16 + 16</text>
+<rect x="62" y="1516" width="206" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="1534.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 14</text>
+<path d="M 268 1534 H 390" fill="none" stroke="#24dfc5" stroke-width="4" stroke-linecap="round"/>
+<rect x="1132" y="1516" width="206" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="1534.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 14</text>
+<path d="M 1009 1534 H 1132" fill="none" stroke="#c0a0ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="374" y="1589" width="652" height="85" rx="6" fill="#1c2c49" stroke="#3d5365" stroke-width="1.5"/>
+<rect x="390" y="1613" width="79" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="429.5" y="1631.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A</text>
+<rect x="930" y="1613" width="79" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="969.5" y="1631.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B</text>
+<circle cx="490" cy="1631" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="490" cy="1631" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M477 1618 L503 1644 M503 1618 L477 1644" stroke="#536c89" stroke-width="1.5"/>
+<circle cx="535" cy="1631" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="535" cy="1631" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M522 1618 L548 1644 M548 1618 L522 1644" stroke="#536c89" stroke-width="1.5"/>
+<text x="580" y="1617" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f0f6fc" text-anchor="start" dominant-baseline="middle">SERVER 07</text>
+<text x="580" y="1648" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">32 TB  ·  16 + 16</text>
+<rect x="62" y="1613" width="206" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="1631.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 15</text>
+<path d="M 268 1631 H 390" fill="none" stroke="#24dfc5" stroke-width="4" stroke-linecap="round"/>
+<rect x="1132" y="1613" width="206" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="1631.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 15</text>
+<path d="M 1009 1631 H 1132" fill="none" stroke="#c0a0ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="374" y="1686" width="652" height="85" rx="6" fill="#1c2c49" stroke="#3d5365" stroke-width="1.5"/>
+<rect x="390" y="1710" width="79" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="429.5" y="1728.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A</text>
+<rect x="930" y="1710" width="79" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="969.5" y="1728.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B</text>
+<circle cx="490" cy="1728" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="490" cy="1728" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M477 1715 L503 1741 M503 1715 L477 1741" stroke="#536c89" stroke-width="1.5"/>
+<circle cx="535" cy="1728" r="17" fill="none" stroke="#536c89" stroke-width="2"/><circle cx="535" cy="1728" r="9" fill="none" stroke="#536c89" stroke-width="1.5"/><path d="M522 1715 L548 1741 M548 1715 L522 1741" stroke="#536c89" stroke-width="1.5"/>
+<text x="580" y="1714" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f0f6fc" text-anchor="start" dominant-baseline="middle">SERVER 08</text>
+<text x="580" y="1745" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="400" fill="#a5b8c8" text-anchor="start" dominant-baseline="middle">32 TB  ·  16 + 16</text>
+<rect x="62" y="1710" width="206" height="36" rx="7" fill="#0b1622" stroke="#24dfc5" stroke-width="1.5"/>
+<text x="165.0" y="1728.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#24dfc5" text-anchor="middle" dominant-baseline="middle">A / 16</text>
+<path d="M 268 1728 H 390" fill="none" stroke="#24dfc5" stroke-width="4" stroke-linecap="round"/>
+<rect x="1132" y="1710" width="206" height="36" rx="7" fill="#0b1622" stroke="#c0a0ff" stroke-width="1.5"/>
+<text x="1235.0" y="1728.0" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#c0a0ff" text-anchor="middle" dominant-baseline="middle">B / 16</text>
+<path d="M 1009 1728 H 1132" fill="none" stroke="#c0a0ff" stroke-width="4" stroke-linecap="round"/>
+<rect x="374" y="1793" width="652" height="108" rx="8" fill="#0b1622" stroke="#3d5365" stroke-width="1.5"/>
+<text x="700" y="1823" font-family="DejaVu Sans Mono, monospace" font-size="19" font-weight="700" fill="#f0f6fc" text-anchor="middle" dominant-baseline="middle">NO SWITCH-TO-SWITCH SAN CABLE</text>
+<text x="700" y="1860" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#a5b8c8" text-anchor="middle" dominant-baseline="middle">A and B remain independent.</text>
+<text x="700.0" y="1965" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#a5b8c8" text-anchor="middle" dominant-baseline="middle">Match each side tag to its switch / port ID. Ethernet ports are documented separately.</text>
+</svg>

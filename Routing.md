@@ -12,7 +12,7 @@ The **source** is the network you create for your servers. The **target VLAN** b
 
 ## Repeatable numbering
 
-For customer number **C** and zero-based app number **A**, use source VLAN `1000 + 10 × C + A`. Reserve ten IDs per customer. Use `10.C.10.0/24`, `10.C.20.0/24` and `10.C.30.0/24` for Apps 0, 1 and 2. Use the decimal numbers without leading zeros.
+For customer number **C** and zero-based app number **A**, use source VLAN `1000 + 10 × C + A`. Reserve ten IDs per customer. Use `10.C.10.0/24`, `10.C.20.0/24`, `10.C.30.0/24` and `10.C.40.0/24` for Apps 0, 1, 2 and 3. Use the decimal numbers without leading zeros.
 
 | Field | Suggested value | Example for customer 7, App 1 |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ For customer number **C** and zero-based app number **A**, use source VLAN `1000
 
 For an ordinary **app route**, select the customer app VLAN. If the form asks for the customer gateway, use the gateway on that app’s wall. For **Firewall IP**, keep the customer VLAN but set the route’s **target IP to the reachable firewall address**. The example wall gateway is listed for identification. It is not the firewall address.
 
-## All 22 routes
+## All 30 primary app routes
 
 Click the customer number to open its build plan. The first three network columns after App describe the proposed source and observed wall VLAN. Check the destination on your own wall.
 
@@ -55,12 +55,33 @@ Click the customer number to open its build plan. The first three network column
 | [11](customers/11-flat-earth-servers.md) | 0 | 1110 | `10.11.10.0/24` | 780 | `69.69.11.0/26` | `69.69.11.1` | App route |
 | [11](customers/11-flat-earth-servers.md) | 1 | 1111 | `10.11.20.0/24` | 677 | `69.2.12.0/27` | `69.2.12.1` | App route |
 | [11](customers/11-flat-earth-servers.md) | 2 | 1112 | `10.11.30.0/24` | 720 | `69.2.13.0/27` | `69.2.13.1` | App route |
+| [12](customers/12-wealthtrack.md) | 0 | 1120 | `10.12.10.0/24` | 628 | `10.25.14.0/27` | `10.25.14.1` | Firewall IP |
+| [12](customers/12-wealthtrack.md) | 1 | 1121 | `10.12.20.0/24` | 541 | `69.4.8.0/26` | `69.4.8.1` | App route |
+| [12](customers/12-wealthtrack.md) | 2 | 1122 | `10.12.30.0/24` | 688 | `48.13.12.0/27` | `48.13.12.1` | App route |
+| [12](customers/12-wealthtrack.md) | 3 | 1123 | `10.12.40.0/24` | 804 | `172.30.12.0/27` | `172.30.12.1` | App route |
+| [13](customers/13-union-busters.md) | 0 | 1130 | `10.13.10.0/24` | 268 | `59.107.12.0/27` | `59.107.12.1` | App route |
+| [13](customers/13-union-busters.md) | 1 | 1131 | `10.13.20.0/24` | 587 | `172.16.13.0/27` | `172.16.13.1` | App route |
+| [13](customers/13-union-busters.md) | 2 | 1132 | `10.13.30.0/24` | 179 | `25.5.8.0/26` | `25.5.8.1` | App route |
+| [13](customers/13-union-busters.md) | 3 | 1133 | `10.13.40.0/24` | 166 | `48.13.14.0/27` | `48.13.14.1` | App route |
 
 For Flat Earth Servers, create VLAN **1111** as the new dedicated App 1 subnet. Route it to **677**. Keep 60,000 IOPS on the subnet credited by the request.
 
 ### Fourth subnet for Flat Earth Servers
 
-For the [two storage racks](customers/11-flat-earth-servers.md#rack-diagrams), add a second App 1 source on VLAN **1113**, subnet `10.11.21.0/24`, gateway `10.11.21.1`. Target VLAN **677**, wall network `69.2.12.0/27`, wall gateway `69.2.12.1`. Test [one storage server](customers/11-flat-earth-servers.md#san-storage) before moving both groups. This optional route is separate from the 22 primary routes above.
+For the [two storage racks](customers/11-flat-earth-servers.md#rack-diagrams), add a second App 1 source on VLAN **1113**, subnet `10.11.21.0/24`, gateway `10.11.21.1`. Target VLAN **677**, wall network `69.2.12.0/27`, wall gateway `69.2.12.1`. Test [one storage server](customers/11-flat-earth-servers.md#san-storage) before moving both groups. This optional route is separate from the 30 primary routes above.
+
+## Additional SAN Ethernet subnets for Customers 12 and 13
+
+The two customers request storage for Apps 0 and 1. Keep the app's existing source and add one distinct source per storage pool where needed.
+
+| Customer | SAN app | Source VLAN | Source subnet | Source gateway | Target VLAN |
+| --- | --- | ---: | --- | --- | ---: |
+| [12 · Wealth Track](customers/12-wealthtrack.md) | 0 | 1124 | `10.12.11.0/24` | `10.12.11.1` | 628 |
+| 12 | 1 | 1125 | `10.12.21.0/24` | `10.12.21.1` | 541 |
+| [13 · Union Busters](customers/13-union-busters.md) | 0 | 1134 | `10.13.11.0/24` | `10.13.11.1` | 268 |
+| 13 | 1 | 1135 | `10.13.21.0/24` | `10.13.21.1` | 587 |
+
+Use /24 on the server side. These are optional proposals for **Ethernet NICs**, not SAN fabric VLANs. Each separate storage server IP must be unique; SAN links have no IP addresses. Confirm extra routes work in-game before deploying. Wealth Track App 0 still needs its Internet firewall route and TCP 443 rule; do not assume the separate storage route completes the firewall request.
 
 ## Move one server first
 
