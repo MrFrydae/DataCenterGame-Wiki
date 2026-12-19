@@ -268,5 +268,7 @@ Using 9 × 7.68 TB disks per shelf also calculates to 134.4 TB effective, but 16
 | [12 · Wealth Track RISC](customers/12-wealthtrack.md#storage-requests) | 1 | 144 TB | 400 TB |
 | [13 · Union Busters SystemX](customers/13-union-busters.md#app-0-and-app-1-storage) | 1 | 0 | 256 TB |
 | [13 · Union Busters RISC](customers/13-union-busters.md#app-0-and-app-1-storage) | 1 | 0 | 256 TB |
+| [14 · Existential Crisis Cloud SystemX](customers/14-existential-crisis-cloud.md#app-0-and-app-1-storage) | 1 | 0 | 256 TB |
+| [14 · Existential Crisis Cloud RISC](customers/14-existential-crisis-cloud.md#app-0-and-app-1-storage) | 1 | 0 | 256 TB |
 
 For 144 TB in a partially used second rack: put 32 TB on four servers and 16 TB on a fifth; split each allocation equally across the two shelves. Leave the remaining three servers unassigned. A complete 400 TB request therefore uses 13 servers with assigned storage. Check app membership, path utilization and the full-performance counter after every assignment. If full performance on loss of one fabric matters, use the conservative 16 TB/server rack design instead.
