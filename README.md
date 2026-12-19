@@ -2,7 +2,7 @@
 
 A field guide to Waseku’s **Data Center**. Start with the customer wall, size each app, then open the service request card. A green wall can still leave you with a 25% income penalty for each unfinished request.
 
-**Scope** · The reference run covers the first fourteen customers. Numbers in the requirements table come from the right side of each app’s speed display. Customer order follows this run. Match by name and check your own wall before buying gear.
+**Scope** · The reference run covers the first sixteen customers. Numbers in the requirements table come from the right side of each app’s speed display. Customer order follows this run. Match by name and check your own wall before buying gear.
 
 ## Find a customer
 
@@ -26,8 +26,10 @@ Click a customer for compatible-server sizing examples, subnet and VLAN suggesti
 | 12 | [<img src="images/logos/12-wealthtrack.webp" alt="Wealth Track" width="36">](images/logos/12-wealthtrack.webp) [Wealth Track](customers/12-wealthtrack.md) | 100,000 | 200,000 | 80,000 | 100,000 | 480,000 | App 0 · TCP 443 and 256 TB; App 1 · 400 TB (all open) |
 | 13 | [<img src="images/logos/13-union-busters.webp" alt="Union Busters" width="36">](images/logos/13-union-busters.webp) [Union Busters](customers/13-union-busters.md) | 100,000 | 100,000 | 250,000 | 100,000 | 550,000 | Apps 0 and 1 · 256 TB each (both open) |
 | 14 | [<img src="images/logos/14-existential-crisis-cloud.webp" alt="Existential Crisis Cloud" width="36">](images/logos/14-existential-crisis-cloud.webp) [Existential Crisis Cloud](customers/14-existential-crisis-cloud.md) | 120,000 | 120,000 | 120,000 | 270,000 | 630,000 | Apps 0 and 1 · 256 TB each (both open) |
+| 15 | [<img src="images/logos/15-ludus.webp" alt="Ludus" width="36">](images/logos/15-ludus.webp) [Ludus](customers/15-ludus.md) | 300,000 | 140,000 | 140,000 | 140,000 | 720,000 | App 3 · dedicated 70,000 IOPS (completed) |
+| 16 | [<img src="images/logos/16-healthcare-denial.webp" alt="Healthcare Denial" width="36">](images/logos/16-healthcare-denial.webp) [Healthcare Denial](customers/16-healthcare-denial.md) | 160,000 | 320,000 | 160,000 | 160,000 | 800,000 | App 2 · TCP 443 (open) |
 
-Together these 34 apps require **3,800,000 IOPS**. “None recorded” means no card was captured for that customer. Check your own request list for additional objectives.
+Together these 42 apps require **5,320,000 IOPS**. “None recorded” means no card was captured for that customer. Check your own request list for additional objectives.
 
 ## Plan the build
 
@@ -35,8 +37,8 @@ Together these 34 apps require **3,800,000 IOPS**. “None recorded” means no 
 | --- | --- |
 | [Floor plan and racks](Floor-plan.md) | Find any position in the 16 × 32 grid, number the seven blocks and budget 47U racks. |
 | [Customer connections and redundancy](Networking.md) | Choose SFP+ or QSFP, wire both paths and test a failed aggregation switch. |
-| [Subnets and routes](Routing.md) | Look up all 34 primary app routes and adapt the example addresses to your save. |
-| [Service request checklist](Requests.md) | See six completed requests, nine open requests, the exact targets and how to diagnose a red check. |
+| [Subnets and routes](Routing.md) | Look up all 42 primary app routes and adapt the example addresses to your save. |
+| [Service request checklist](Requests.md) | See seven completed requests, ten open requests, the exact targets and how to diagnose a red check. |
 | [SAN and storage](Storage.md) | Reproduce a 256 TB allocation, plan the drive purchase and cable two groups of eight servers or build a 256 TB maximum-density rack. |
 
 ## Read a customer wall
