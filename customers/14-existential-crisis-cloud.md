@@ -10,17 +10,15 @@ Two storage requests: 256 TB for App 0 (SystemX) and 256 TB for App 1 (RISC). Bo
 
 ## Compute plan
 
-Seven positions per rack, top-down: slot 1 is 3U/5,000 IOPS; slots 2–7 are 7U/12,000 IOPS. Start positions are the player's actual reported cursors, overriding the earlier Customer 13 projected cursors.
+| App | Required IOPS | At 5,000 IOPS each | At 12,000 IOPS each |
+| --- | ---: | ---: | ---: |
+| 0 · SystemX (yellow) | 120,000 | 24 | 10 |
+| 1 · RISC (blue) | 120,000 | 24 | 10 |
+| 2 · Mainframe (purple) | 120,000 | 24 | 10 |
+| 3 · GPU (green) | 270,000 | 54 | 23 |
+| **Total** | **630,000** | **126** | **53** |
 
-| App | Required IOPS | Start | Allocation (top-down, successive racks separated by /) | 3U | 7U | Servers | Planned IOPS | Next free |
-| --- | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: |
-| 0 · SystemX (yellow) | 120,000 | 6 | 6–7 / 1–7 / 1–3 | 2 | 10 | 12 | 130,000 | 4 |
-| 1 · RISC (blue) | 120,000 | 3 | 3–7 / 1–6 | 1 | 10 | 11 | 125,000 | 7 |
-| 2 · Mainframe (purple) | 120,000 | 7 | 7 / 1–7 / 1–4 | 2 | 10 | 12 | 130,000 | 5 |
-| 3 · GPU (green) | 270,000 | 6 | 6–7 / 1–7 / 1–7 / 1–7 / 1–2 | 4 | 21 | 25 | 272,000 | 3 |
-| **Total** | **630,000** | | | **9** | **51** | **60** | **657,000** | |
-
-**Next planned positions for Customer 15:** SystemX **4**, RISC **7**, Mainframe **5**, GPU **3**. The player subsequently reported actual Customer 15 starting positions of **7 / 4 / 5 / 3**; use those in the [Ludus plan](15-ludus.md). This is a standalone compute plan with 27,000 IOPS surplus, not a compute failover guarantee. If the SAN servers contribute to the app's IOPS, measure their contribution before reducing compute allocations or changing rolling positions.
+These are alternative sizing examples, not a prescribed rack layout. Choose compatible equipment, round up separately for each app, and verify the actual IOPS before counting spare capacity. If storage servers contribute to the app's compute output, measure that contribution before buying additional servers. Allow additional capacity if full performance must be maintained after a server failure.
 
 ## Suggested routes
 
@@ -33,7 +31,7 @@ Seven positions per rack, top-down: slot 1 is 3U/5,000 IOPS; slots 2–7 are 7U/
 | 0 · SAN Ethernet | 1144 | `10.14.11.0/24` | `10.14.11.1` | 549 | `192.20.13.0/27` | `192.20.13.1` |
 | 1 · SAN Ethernet | 1145 | `10.14.21.0/24` | `10.14.21.1` | 976 | `48.13.13.0/27` | `48.13.13.1` |
 
-**Server mask:** 255.255.255.0. Compute host octets start at .11: SystemX .11–.22, RISC .11–.21, Mainframe .11–.22, GPU .11–.35. Assign each SAN pool .11–.18 on its own Ethernet subnet. Wall masks: /27 = 255.255.255.224; /26 = 255.255.255.192. Wall values were transcribed from a small screenshot; check before configuring. Target IP, if required for the normal app route, is the wall gateway.
+**Server mask:** 255.255.255.0. Start compute host addresses at .11. Assign each SAN pool .11–.18 on its own Ethernet subnet. Wall masks: /27 = 255.255.255.224; /26 = 255.255.255.192. Wall values were transcribed from a small screenshot; check before configuring. Target IP, if required for the normal app route, is the wall gateway.
 
 The separate SAN Ethernet routes are optional, but necessary to associate those dedicated source subnets with the intended app. Validate on one server before transferring the entire rack. The storage HBA fibers themselves are independent of Ethernet VLANs.
 
