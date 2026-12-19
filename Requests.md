@@ -2,7 +2,7 @@
 
 [Customer index](README.md) · [Routes](Routing.md) · [Storage](Storage.md)
 
-Each of the thirteen cards below showed a **10,000 reward**. Each unfinished request reduces that customer’s income by **25%**. Madeep showed a 50% penalty while both requests were open. A customer with an otherwise healthy wall can still be losing income.
+Each of the fifteen cards below showed a **10,000 reward**. Each unfinished request reduces that customer’s income by **25%**. Madeep showed a 50% penalty while both requests were open. A customer with an otherwise healthy wall can still be losing income.
 
 ## Completed examples
 
@@ -17,7 +17,7 @@ Each of the thirteen cards below showed a **10,000 reward**. Each unfinished req
 
 ## Open requests
 
-The latest captures showed Flat Earth Servers with two open App 1 requests (50% penalty), Wealth Track with three open requests (75%), and Union Busters with two storage requests (50%).
+The latest captures showed Flat Earth Servers with two open App 1 requests (50% penalty), Wealth Track with three open requests (75%), Union Busters with two storage requests (50%), and Existential Crisis Cloud with two storage requests (50%).
 
 | Customer · request | Goal | At capture |
 | --- | --- | --- |
@@ -28,6 +28,8 @@ The latest captures showed Flat Earth Servers with two open App 1 requests (50% 
 | [12 · App 1 SAN](customers/12-wealthtrack.md#storage-requests) | 400 TB at full performance | 0 GB |
 | [13 · App 0 SAN](customers/13-union-busters.md#app-0-and-app-1-storage) | 256 TB at full performance | 0 GB |
 | [13 · App 1 SAN](customers/13-union-busters.md#app-0-and-app-1-storage) | 256 TB at full performance | 0 GB |
+| [14 · App 0 SAN](customers/14-existential-crisis-cloud.md#app-0-and-app-1-storage) | 256 TB at full performance | 0 GB, 0 assigned servers |
+| [14 · App 1 SAN](customers/14-existential-crisis-cloud.md#app-0-and-app-1-storage) | 256 TB at full performance | 0 GB, 0 assigned servers |
 
 ## Dedicated subnet
 
@@ -76,4 +78,4 @@ Reserve HBA-compatible servers for Madeep App 1. Install the cards, wire the sto
 
 The completed setup used 16 servers with 16 TB each. Use the [SAN build guide](Storage.md) to stage 128 TB at a time. If assigned space exceeds the full-performance counter, inspect per-server bandwidth, paths and customer assignment before adding drives.
 
-For the newer customers, use the [maximum-density 256 TB rack](Storage.md#maximum-density-256-tb-san-rack) as the unit of expansion. Wealth Track's 400 TB RISC request needs one full 256 TB rack and 144 TB assigned on the second; Union Busters uses one 256 TB rack per requested app. These are calculated two-path designs, not validated completion records.
+For the newer customers, use the [maximum-density 256 TB rack](Storage.md#maximum-density-256-tb-san-rack) as the unit of expansion. Wealth Track's 400 TB RISC request needs one full 256 TB rack and 144 TB assigned on the second; Union Busters and Existential Crisis Cloud use one 256 TB rack per requested app. These are calculated two-path designs, not validated completion records.
